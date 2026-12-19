@@ -5,7 +5,8 @@
  * (apps/web/src/views/styles.ts) so the whole project reads as one system.
  *
  * Deliberately theme-invariant (not tokens here): TEMPERATURE_BANDS and
- * CITY_COLORS (saturated mid-tones that read on both backgrounds), the
+ * CITY_COLORS (saturated mid-tones that read on both backgrounds),
+ * KOPPEN_COLORS (readers know climates by these colors), the
  * heatmap night overlay and month gridlines (they act on band colors, not the
  * page), and the radar city marker.
  */
@@ -55,6 +56,10 @@ export interface ChartTheme {
    * fine text needs more contrast per background than a glyph stroke does.
    */
   precip: string;
+  /** Ranking bars: main segment, its paler companion, and text set on the main one. */
+  bar: string;
+  barSoft: string;
+  barText: string;
   radar: RadarTheme;
 }
 
@@ -72,6 +77,9 @@ export const LIGHT_THEME: ChartTheme = {
   naColor: '#e5e7eb',
   peakHalo: '#ffffff',
   precip: '#2563eb',
+  bar: '#257de0',
+  barSoft: '#84b9f3',
+  barText: '#ffffff',
   radar: {
     backdrop: '#e8e8e6',
     basemapStyle: 'light',
@@ -104,6 +112,9 @@ export const DARK_THEME: ChartTheme = {
   naColor: '#37383f',
   peakHalo: '#1a1a1e',
   precip: '#60a5fa',
+  bar: '#338ced',
+  barSoft: '#1757ac',
+  barText: '#0b0b0d',
   radar: {
     // Matches the dark_nolabels tile tone (not the Discord bg): it only shows
     // in polar blank slots and sub-pixel seams between tiles.
@@ -125,3 +136,37 @@ export const DARK_THEME: ChartTheme = {
 export function resolveTheme(name?: ThemeName | null): ChartTheme {
   return name === 'light' ? LIGHT_THEME : DARK_THEME;
 }
+
+/** Map color per standard Köppen code, as published by Beck et al. (2023). */
+export const KOPPEN_COLORS: Record<string, string> = {
+  Af: '#0000ff',
+  Am: '#0078ff',
+  Aw: '#46aafa',
+  BWh: '#ff0000',
+  BWk: '#ff9696',
+  BSh: '#f5a500',
+  BSk: '#ffdc64',
+  Csa: '#ffff00',
+  Csb: '#c8c800',
+  Csc: '#969600',
+  Cwa: '#96ff96',
+  Cwb: '#64c864',
+  Cwc: '#329632',
+  Cfa: '#c8ff50',
+  Cfb: '#64ff50',
+  Cfc: '#32c800',
+  Dsa: '#ff00ff',
+  Dsb: '#c800c8',
+  Dsc: '#963296',
+  Dsd: '#966496',
+  Dwa: '#aaafff',
+  Dwb: '#5a78dc',
+  Dwc: '#4b50b4',
+  Dwd: '#320087',
+  Dfa: '#00ffff',
+  Dfb: '#37c8ff',
+  Dfc: '#007d7d',
+  Dfd: '#00465f',
+  ET: '#b2b2b2',
+  EF: '#666666',
+};

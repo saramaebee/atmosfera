@@ -1,0 +1,4030 @@
+{
+  "source": "Beck et al. (2023), 1991–2020, ~1 km grid; tags also use WorldClim 2.1, 1970–2000.",
+  "minimumAreaKm2": 500,
+  "countries": [
+    {
+      "name": "Afghanistan",
+      "codes": ["AF", "AFG"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 26.471,
+        "Dsb": 22.751,
+        "BSk": 13.186,
+        "Dsa": 10.722,
+        "Csa": 7.396,
+        "BSh": 7.113,
+        "Dsc": 6.303,
+        "ET": 4.257,
+        "Dfb": 0.755,
+        "Cfa": 0.542,
+        "Dfc": 0.239,
+        "BWk": 0.121,
+        "Dfa": 0.089
+      },
+      "extended": {
+        "BWhs": 26.471,
+        "Dsb": 22.751,
+        "BSks": 13.186,
+        "Dsa": 10.722,
+        "BShs": 7.113,
+        "Dsc": 6.303,
+        "Csah": 4.799,
+        "ETs": 3.311,
+        "Csa": 2.597,
+        "ET": 0.946,
+        "Cfah": 0.489,
+        "Dfb": 0.452,
+        "Dfbs": 0.304,
+        "Dfcs": 0.153,
+        "BWks": 0.121,
+        "Dfc": 0.086
+      }
+    },
+    {
+      "name": "Albania",
+      "codes": ["AL", "ALB"],
+      "continent": "Europe",
+      "base": {
+        "Csa": 36.849,
+        "Cfa": 21.203,
+        "Dfb": 19.152,
+        "Cfb": 10.332,
+        "Csb": 9.483
+      },
+      "extended": {
+        "Csa": 36.849,
+        "Cfas": 20.905,
+        "Dfbs": 18.013,
+        "Cfbs": 6.767,
+        "Csb": 4.902,
+        "Csbh": 4.581,
+        "Cfbsh": 2.993
+      }
+    },
+    {
+      "name": "Algeria",
+      "codes": ["DZ", "DZA"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 88.982,
+        "BSk": 5.445,
+        "Csa": 3.562,
+        "BWk": 1.582,
+        "BSh": 0.382,
+        "Csb": 0.025
+      },
+      "extended": {
+        "BWhs": 77.58,
+        "BWh": 8.448,
+        "BSks": 5.203,
+        "Csa": 3.039,
+        "BWhw": 2.954,
+        "BWks": 1.547,
+        "Csah": 0.523,
+        "BShs": 0.382,
+        "BSk": 0.242,
+        "Csbh": 0.025
+      }
+    },
+    {
+      "name": "Andorra",
+      "codes": ["AD", "AND"],
+      "continent": "Europe",
+      "base": {
+        "Dfc": 53.53
+      },
+      "extended": {
+        "Dfc": 53.53
+      }
+    },
+    {
+      "name": "Angola",
+      "codes": ["AO", "AGO"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 47.847,
+        "Cwa": 25.436,
+        "BSh": 16.474,
+        "Cwb": 6.756,
+        "BWh": 3.367,
+        "Csa": 0.119
+      },
+      "extended": {
+        "Aw": 47.847,
+        "Cwah": 25.436,
+        "BShw": 13.624,
+        "Cwbh": 6.755,
+        "BWhs": 3.148,
+        "BShs": 2.85,
+        "BWhw": 0.219,
+        "Csah": 0.119
+      }
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "codes": ["AG", "ATG"],
+      "continent": "North America",
+      "base": {
+        "Aw": 100.0
+      },
+      "extended": {
+        "Aw": 100.0
+      }
+    },
+    {
+      "name": "Argentina",
+      "codes": ["AR", "ARG"],
+      "continent": "South America",
+      "base": {
+        "Cfa": 28.087,
+        "BSk": 25.883,
+        "Cwa": 9.548,
+        "BSh": 8.259,
+        "BWk": 7.504,
+        "ET": 6.354,
+        "Cfb": 3.863,
+        "Csb": 3.219,
+        "Cwb": 2.121,
+        "BWh": 1.849,
+        "Dsc": 1.017,
+        "Cfc": 0.629,
+        "Dfc": 0.606,
+        "Dsb": 0.591,
+        "Cwc": 0.145,
+        "EF": 0.123,
+        "Dfb": 0.116,
+        "Csc": 0.052,
+        "Dwc": 0.024
+      },
+      "extended": {
+        "Cfa": 28.087,
+        "BSk": 20.434,
+        "Cwa": 9.277,
+        "BShw": 8.234,
+        "BWk": 3.725,
+        "Cfb": 3.237,
+        "BSks": 2.859,
+        "BWkw": 2.848,
+        "ETw": 2.721,
+        "BSkw": 2.584,
+        "Cwbh": 1.967,
+        "ETs": 1.947,
+        "Csb": 1.817,
+        "BWhw": 1.804,
+        "ET": 1.685,
+        "Csbh": 1.402,
+        "Dsc": 1.017,
+        "BWks": 0.931,
+        "Dsb": 0.591,
+        "Cfc": 0.42,
+        "Dfc": 0.409,
+        "Cfbh": 0.364,
+        "Cwah": 0.272,
+        "Cfbs": 0.204,
+        "Dfcs": 0.197,
+        "Cwb": 0.154,
+        "Cfci": 0.145,
+        "Cwch": 0.145,
+        "Dfb": 0.116,
+        "EFs": 0.072,
+        "Cfbsh": 0.054,
+        "Cfcsh": 0.048,
+        "EF": 0.047,
+        "BWh": 0.045,
+        "Csc": 0.045,
+        "BSh": 0.025,
+        "Dwc": 0.024
+      }
+    },
+    {
+      "name": "Armenia",
+      "codes": ["AM", "ARM"],
+      "continent": "Asia",
+      "base": {
+        "Dfb": 69.273,
+        "Dfc": 10.774,
+        "Dfa": 7.373,
+        "BSk": 7.351,
+        "Cfa": 2.162,
+        "Dsb": 1.736
+      },
+      "extended": {
+        "Dfb": 69.273,
+        "Dfc": 10.774,
+        "Dfa": 7.373,
+        "BSk": 4.219,
+        "BSks": 3.132,
+        "Cfa": 2.129,
+        "Dsb": 1.736
+      }
+    },
+    {
+      "name": "Australia",
+      "codes": ["AU", "AUS"],
+      "continent": "Oceania",
+      "base": {
+        "BWh": 43.451,
+        "BSh": 28.145,
+        "Aw": 9.759,
+        "BSk": 6.377,
+        "Cfa": 4.547,
+        "Cfb": 4.15,
+        "Csb": 1.333,
+        "Csa": 0.903,
+        "Cwa": 0.783,
+        "BWk": 0.376,
+        "Am": 0.081,
+        "Cfc": 0.052,
+        "Af": 0.025,
+        "Dfb": 0.009
+      },
+      "extended": {
+        "BWh": 25.59,
+        "BShw": 13.285,
+        "BSh": 11.514,
+        "Aw": 9.759,
+        "BWhs": 9.427,
+        "BWhw": 8.434,
+        "BSk": 5.528,
+        "Cfa": 4.507,
+        "BShs": 3.346,
+        "Cfb": 3.269,
+        "Csb": 1.278,
+        "Csa": 0.902,
+        "BSks": 0.849,
+        "Cwa": 0.775,
+        "Cfbh": 0.516,
+        "BWk": 0.376,
+        "Cfbi": 0.245,
+        "Cfbsi": 0.11,
+        "Am": 0.081,
+        "Csbi": 0.056,
+        "Cfch": 0.033,
+        "Af": 0.025,
+        "Cfas": 0.024,
+        "Cfai": 0.012,
+        "Dfb": 0.009,
+        "Cfbs": 0.008,
+        "Cfci": 0.007,
+        "Cwah": 0.007
+      }
+    },
+    {
+      "name": "Austria",
+      "codes": ["AT", "AUT"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 64.165,
+        "Dfc": 19.54,
+        "Cfb": 9.067,
+        "ET": 6.752
+      },
+      "extended": {
+        "Dfb": 64.165,
+        "Dfc": 19.54,
+        "Cfb": 9.067,
+        "ET": 6.752
+      }
+    },
+    {
+      "name": "Azerbaijan",
+      "codes": ["AZ", "AZE"],
+      "continent": "Asia",
+      "base": {
+        "BSk": 38.698,
+        "Cfa": 21.9,
+        "Dfb": 20.814,
+        "Csa": 5.934,
+        "Dfc": 4.161,
+        "Dfa": 3.124,
+        "Dsb": 2.569,
+        "Dsa": 1.85,
+        "ET": 0.732
+      },
+      "extended": {
+        "Cfa": 21.813,
+        "Dfb": 20.814,
+        "BSks": 19.538,
+        "BSk": 19.16,
+        "Csa": 5.87,
+        "Dfc": 4.161,
+        "Dfa": 3.124,
+        "Dsb": 2.569,
+        "Dsa": 1.85,
+        "ET": 0.732
+      }
+    },
+    {
+      "name": "Bahamas",
+      "codes": ["BS", "BHS"],
+      "continent": "North America",
+      "base": {
+        "Aw": 85.457,
+        "Am": 14.056
+      },
+      "extended": {
+        "Aw": 67.76,
+        "As": 17.697,
+        "Am": 14.056
+      }
+    },
+    {
+      "name": "Bahrain",
+      "codes": ["BH", "BHR"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 100.0
+      },
+      "extended": {
+        "BWhs": 100.0
+      }
+    },
+    {
+      "name": "Bangladesh",
+      "codes": ["BD", "BGD"],
+      "continent": "Asia",
+      "base": {
+        "Cwa": 55.952,
+        "Aw": 22.993,
+        "Am": 21.055
+      },
+      "extended": {
+        "Cwa": 55.952,
+        "Aw": 22.993,
+        "Am": 21.055
+      }
+    },
+    {
+      "name": "Barbados",
+      "codes": ["BB", "BRB"],
+      "continent": "North America",
+      "base": {
+        "Am": 97.638
+      },
+      "extended": {
+        "Am": 97.638
+      }
+    },
+    {
+      "name": "Belarus",
+      "codes": ["BY", "BLR"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 100.0
+      },
+      "extended": {
+        "Dfb": 100.0
+      }
+    },
+    {
+      "name": "Belgium",
+      "codes": ["BE", "BEL"],
+      "continent": "Europe",
+      "base": {
+        "Cfb": 99.977
+      },
+      "extended": {
+        "Cfb": 99.977
+      }
+    },
+    {
+      "name": "Belize",
+      "codes": ["BZ", "BLZ"],
+      "continent": "North America",
+      "base": {
+        "Am": 65.93,
+        "Aw": 18.983,
+        "Af": 15.087
+      },
+      "extended": {
+        "Am": 65.93,
+        "Aw": 16.873,
+        "Af": 15.087
+      }
+    },
+    {
+      "name": "Benin",
+      "codes": ["BJ", "BEN"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 95.482,
+        "BSh": 4.518
+      },
+      "extended": {
+        "Aw": 95.482,
+        "BShw": 4.518
+      }
+    },
+    {
+      "name": "Bhutan",
+      "codes": ["BT", "BTN"],
+      "continent": "Asia",
+      "base": {
+        "Cwb": 38.26,
+        "ET": 22.128,
+        "Cwa": 21.202,
+        "Dwb": 11.528,
+        "Dwc": 6.178
+      },
+      "extended": {
+        "Cwbh": 38.26,
+        "ETw": 22.128,
+        "Dwb": 11.528,
+        "Cwa": 11.101,
+        "Cwah": 9.722,
+        "Dwc": 6.178
+      }
+    },
+    {
+      "name": "Bolivia",
+      "codes": ["BO", "BOL"],
+      "continent": "South America",
+      "base": {
+        "Aw": 43.952,
+        "Am": 14.259,
+        "ET": 8.284,
+        "BSk": 7.88,
+        "Cwb": 7.299,
+        "BSh": 4.536,
+        "Cfb": 3.503,
+        "Af": 3.043,
+        "Cwa": 3.021,
+        "BWk": 2.047,
+        "Cwc": 1.924,
+        "Cfa": 0.201,
+        "Cfc": 0.047
+      },
+      "extended": {
+        "Aw": 43.952,
+        "Am": 14.259,
+        "BSkw": 7.88,
+        "ETw": 7.596,
+        "Cwbh": 7.299,
+        "Cfbh": 3.503,
+        "BShw": 3.109,
+        "Af": 3.043,
+        "BWkw": 2.026,
+        "Cwch": 1.924,
+        "Cwah": 1.57,
+        "Cwa": 1.451,
+        "BSh": 1.427,
+        "ET": 0.688,
+        "Cfah": 0.16,
+        "Cfch": 0.047
+      }
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "codes": ["BA", "BIH"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 41.461,
+        "Cfa": 29.314,
+        "Cfb": 27.422,
+        "Dfc": 1.241
+      },
+      "extended": {
+        "Dfb": 39.107,
+        "Cfa": 22.932,
+        "Cfb": 22.868,
+        "Cfas": 6.382,
+        "Cfbs": 4.027,
+        "Dfbs": 2.353,
+        "Dfc": 1.236
+      }
+    },
+    {
+      "name": "Botswana",
+      "codes": ["BW", "BWA"],
+      "continent": "Africa",
+      "base": {
+        "BSh": 77.237,
+        "BWh": 22.763
+      },
+      "extended": {
+        "BShw": 77.237,
+        "BWhw": 22.735
+      }
+    },
+    {
+      "name": "Brazil",
+      "codes": ["BR", "BRA"],
+      "continent": "South America",
+      "base": {
+        "Aw": 48.478,
+        "Am": 18.964,
+        "Af": 17.597,
+        "Cfa": 5.924,
+        "BSh": 5.287,
+        "Cfb": 1.881,
+        "Cwa": 1.369,
+        "Cwb": 0.464,
+        "BWh": 0.036
+      },
+      "extended": {
+        "Aw": 46.666,
+        "Am": 18.964,
+        "Af": 17.597,
+        "Cfa": 5.671,
+        "BShs": 2.758,
+        "BShw": 1.882,
+        "As": 1.812,
+        "Cfb": 1.167,
+        "Cwa": 1.104,
+        "BSh": 0.647,
+        "Cfbh": 0.627,
+        "Cwbh": 0.459,
+        "Cwah": 0.265,
+        "Cfai": 0.249,
+        "Cfbi": 0.07,
+        "BWhs": 0.035,
+        "Cfbhi": 0.017
+      }
+    },
+    {
+      "name": "Brunei",
+      "codes": ["BN", "BRN"],
+      "continent": "Asia",
+      "base": {
+        "Af": 100.0
+      },
+      "extended": {
+        "Af": 100.0
+      }
+    },
+    {
+      "name": "Bulgaria",
+      "codes": ["BG", "BGR"],
+      "continent": "Europe",
+      "base": {
+        "Cfa": 56.006,
+        "Dfb": 27.368,
+        "Dfa": 11.801,
+        "Csa": 2.129,
+        "Cfb": 1.552,
+        "Dfc": 1.039
+      },
+      "extended": {
+        "Cfa": 56.006,
+        "Dfb": 27.368,
+        "Dfa": 11.801,
+        "Csa": 2.129,
+        "Cfb": 1.552,
+        "Dfc": 1.039
+      }
+    },
+    {
+      "name": "Burkina Faso",
+      "codes": ["BF", "BFA"],
+      "continent": "Africa",
+      "base": {
+        "BSh": 54.123,
+        "Aw": 42.745,
+        "BWh": 3.132
+      },
+      "extended": {
+        "Aw": 42.745,
+        "BShw": 40.429,
+        "BShs": 13.694,
+        "BWhs": 3.132
+      }
+    },
+    {
+      "name": "Burundi",
+      "codes": ["BI", "BDI"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 79.918,
+        "Cwb": 20.082
+      },
+      "extended": {
+        "Aw": 79.918,
+        "Cwbh": 20.082
+      }
+    },
+    {
+      "name": "Cambodia",
+      "codes": ["KH", "KHM"],
+      "continent": "Asia",
+      "base": {
+        "Aw": 83.525,
+        "Am": 16.446
+      },
+      "extended": {
+        "Aw": 83.525,
+        "Am": 16.446
+      }
+    },
+    {
+      "name": "Cameroon",
+      "codes": ["CM", "CMR"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 73.934,
+        "Am": 17.964,
+        "BSh": 4.981,
+        "Af": 1.366,
+        "Cwb": 1.134,
+        "BWh": 0.527
+      },
+      "extended": {
+        "Aw": 73.934,
+        "Am": 17.964,
+        "BShw": 3.699,
+        "Af": 1.366,
+        "BShs": 1.281,
+        "Cwbh": 1.134,
+        "BWhs": 0.527
+      }
+    },
+    {
+      "name": "Canada",
+      "codes": ["CA", "CAN"],
+      "continent": "North America",
+      "base": {
+        "Dfc": 50.196,
+        "Dfb": 26.362,
+        "ET": 17.138,
+        "Dsc": 3.819,
+        "BSk": 0.894,
+        "EF": 0.685,
+        "Cfb": 0.404,
+        "Dfa": 0.267,
+        "Dsb": 0.101,
+        "Csb": 0.064,
+        "Dwc": 0.037,
+        "Cfc": 0.033
+      },
+      "extended": {
+        "Dfc": 49.423,
+        "Dfb": 26.067,
+        "ET": 14.279,
+        "Dsc": 3.819,
+        "ETs": 2.147,
+        "BSk": 0.89,
+        "Dfcs": 0.773,
+        "ETw": 0.712,
+        "EF": 0.517,
+        "Cfbs": 0.326,
+        "Dfbs": 0.295,
+        "Dfa": 0.267,
+        "EFw": 0.119,
+        "Dsb": 0.101,
+        "Csb": 0.064,
+        "EFs": 0.049,
+        "Cfbsi": 0.047,
+        "Dwc": 0.037,
+        "Cfcsi": 0.017,
+        "Cfb": 0.016,
+        "Cfbi": 0.015,
+        "Cfcs": 0.012
+      }
+    },
+    {
+      "name": "Central African Republic",
+      "codes": ["CF", "CAF"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 97.378,
+        "BSh": 2.065,
+        "Am": 0.557
+      },
+      "extended": {
+        "Aw": 97.378,
+        "BShw": 2.06,
+        "Am": 0.557
+      }
+    },
+    {
+      "name": "Chad",
+      "codes": ["TD", "TCD"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 66.494,
+        "BSh": 17.236,
+        "Aw": 15.693,
+        "BWk": 0.577
+      },
+      "extended": {
+        "BWhw": 33.986,
+        "BWhs": 25.486,
+        "Aw": 15.693,
+        "BShs": 11.618,
+        "BWh": 7.022,
+        "BShw": 5.618,
+        "BWkw": 0.576
+      }
+    },
+    {
+      "name": "Chile",
+      "codes": ["CL", "CHL"],
+      "continent": "South America",
+      "base": {
+        "ET": 29.434,
+        "BWk": 24.477,
+        "Csb": 14.402,
+        "Cfb": 12.142,
+        "Cfc": 7.287,
+        "BWh": 3.424,
+        "BSk": 3.005,
+        "Dsc": 1.867,
+        "Csa": 1.828,
+        "Dfc": 0.969,
+        "Dsb": 0.69,
+        "EF": 0.322,
+        "Csc": 0.153
+      },
+      "extended": {
+        "ET": 16.671,
+        "BWks": 15.519,
+        "Csb": 11.042,
+        "ETs": 6.932,
+        "BWkw": 6.267,
+        "ETw": 5.83,
+        "Cfbs": 5.383,
+        "Cfc": 3.303,
+        "Csbh": 3.234,
+        "Cfbi": 3.178,
+        "Cfci": 3.129,
+        "BSks": 2.735,
+        "BWk": 2.691,
+        "Dsc": 1.867,
+        "Cfbsi": 1.852,
+        "Csa": 1.826,
+        "BWhs": 1.414,
+        "Cfb": 1.148,
+        "BWhw": 1.103,
+        "BWh": 0.906,
+        "Dsb": 0.69,
+        "Dfcs": 0.588,
+        "Cfbsh": 0.579,
+        "Cfcsh": 0.493,
+        "Dfc": 0.381,
+        "Cfcs": 0.283,
+        "EF": 0.253,
+        "Csc": 0.134,
+        "BSkw": 0.132,
+        "Csbi": 0.127,
+        "BSk": 0.108
+      }
+    },
+    {
+      "name": "China",
+      "codes": ["CN", "CHN"],
+      "continent": "Asia",
+      "base": {
+        "ET": 19.763,
+        "BWk": 16.989,
+        "Cfa": 15.604,
+        "BSk": 10.225,
+        "Dwb": 9.794,
+        "Dwa": 9.727,
+        "Cwa": 7.403,
+        "Dwc": 5.508,
+        "Cwb": 3.107,
+        "Dfc": 0.501,
+        "Dfb": 0.397,
+        "EF": 0.297,
+        "Aw": 0.148,
+        "Am": 0.133,
+        "Cfb": 0.122,
+        "Csb": 0.094,
+        "Csa": 0.077,
+        "Dfa": 0.077,
+        "Dsc": 0.025,
+        "BSh": 0.009
+      },
+      "extended": {
+        "ETw": 18.826,
+        "BWkw": 15.021,
+        "Cfa": 14.787,
+        "Dwb": 9.794,
+        "Dwa": 9.727,
+        "BSkw": 8.286,
+        "Dwc": 5.508,
+        "Cwa": 5.281,
+        "Cwbh": 3.107,
+        "Cwah": 2.122,
+        "BSk": 1.924,
+        "BWk": 1.914,
+        "Cfah": 0.816,
+        "ET": 0.757,
+        "Dfc": 0.501,
+        "Dfb": 0.397,
+        "EFw": 0.218,
+        "ETs": 0.179,
+        "Aw": 0.148,
+        "Am": 0.133,
+        "Cfbh": 0.122,
+        "Csbh": 0.094,
+        "EF": 0.079,
+        "Dfa": 0.077,
+        "Csah": 0.076,
+        "BWks": 0.054,
+        "Dsc": 0.025,
+        "BSks": 0.015,
+        "BShs": 0.008
+      }
+    },
+    {
+      "name": "Colombia",
+      "codes": ["CO", "COL"],
+      "continent": "South America",
+      "base": {
+        "Af": 51.51,
+        "Am": 28.232,
+        "Cfb": 9.435,
+        "Aw": 7.808,
+        "ET": 1.626,
+        "BSh": 0.621,
+        "Cwb": 0.375,
+        "Cfc": 0.162,
+        "BWh": 0.148,
+        "Csb": 0.079
+      },
+      "extended": {
+        "Af": 51.51,
+        "Am": 28.232,
+        "Cfbh": 7.755,
+        "Aw": 7.444,
+        "Cfbsh": 1.68,
+        "ET": 1.46,
+        "BShs": 0.621,
+        "Cwbh": 0.375,
+        "As": 0.364,
+        "BWhs": 0.148,
+        "Cfch": 0.141,
+        "ETs": 0.135,
+        "Csbh": 0.079
+      }
+    },
+    {
+      "name": "Comoros",
+      "codes": ["KM", "COM"],
+      "continent": "Africa",
+      "base": {
+        "Am": 85.819
+      },
+      "extended": {
+        "Am": 85.819
+      }
+    },
+    {
+      "name": "Costa Rica",
+      "codes": ["CR", "CRI"],
+      "continent": "North America",
+      "base": {
+        "Af": 42.278,
+        "Am": 27.914,
+        "Aw": 16.912,
+        "Cfb": 11.271
+      },
+      "extended": {
+        "Af": 42.278,
+        "Am": 27.914,
+        "Aw": 16.912,
+        "Cfbh": 7.846,
+        "Cfbsh": 3.425
+      }
+    },
+    {
+      "name": "Croatia",
+      "codes": ["HR", "HRV"],
+      "continent": "Europe",
+      "base": {
+        "Cfa": 59.879,
+        "Cfb": 23.671,
+        "Dfb": 8.847,
+        "Csa": 7.439
+      },
+      "extended": {
+        "Cfa": 53.968,
+        "Cfb": 21.372,
+        "Dfb": 8.7,
+        "Csa": 7.439,
+        "Cfas": 5.911,
+        "Cfbs": 1.751
+      }
+    },
+    {
+      "name": "Cuba",
+      "codes": ["CU", "CUB"],
+      "continent": "North America",
+      "base": {
+        "Aw": 80.143,
+        "Am": 16.045,
+        "Af": 3.514
+      },
+      "extended": {
+        "Aw": 80.083,
+        "Am": 16.045,
+        "Af": 3.514
+      }
+    },
+    {
+      "name": "Cyprus",
+      "codes": ["CY", "CYP"],
+      "continent": "Asia",
+      "base": {
+        "Csa": 89.884
+      },
+      "extended": {
+        "Csa": 84.766
+      }
+    },
+    {
+      "name": "Czechia",
+      "codes": ["CZ", "CZE"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 97.232,
+        "Cfb": 1.719,
+        "Dfc": 1.05
+      },
+      "extended": {
+        "Dfb": 97.232,
+        "Cfb": 1.719,
+        "Dfc": 1.05
+      }
+    },
+    {
+      "name": "Democratic Republic of the Congo",
+      "codes": ["CD", "COD"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 55.953,
+        "Af": 23.092,
+        "Am": 16.763,
+        "Cwa": 2.233,
+        "Cwb": 1.086,
+        "Cfb": 0.87
+      },
+      "extended": {
+        "Aw": 55.951,
+        "Af": 23.092,
+        "Am": 16.763,
+        "Cwah": 2.233,
+        "Cwbh": 1.086,
+        "Cfbh": 0.87
+      }
+    },
+    {
+      "name": "Denmark",
+      "codes": ["DK", "DNK"],
+      "continent": "Europe",
+      "base": {
+        "Cfb": 100.0
+      },
+      "extended": {
+        "Cfb": 100.0
+      }
+    },
+    {
+      "name": "Djibouti",
+      "codes": ["DJ", "DJI"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 99.578
+      },
+      "extended": {
+        "BWhs": 68.679,
+        "BWh": 24.925,
+        "BWhw": 5.974
+      }
+    },
+    {
+      "name": "Dominica",
+      "codes": ["DM", "DMA"],
+      "continent": "North America",
+      "base": {
+        "Af": 100.0
+      },
+      "extended": {
+        "Af": 100.0
+      }
+    },
+    {
+      "name": "Dominican Republic",
+      "codes": ["DO", "DOM"],
+      "continent": "North America",
+      "base": {
+        "Af": 37.961,
+        "Aw": 34.391,
+        "Am": 14.93,
+        "Cfb": 11.769
+      },
+      "extended": {
+        "Af": 37.961,
+        "Aw": 33.544,
+        "Am": 14.93,
+        "Cfbh": 11.579
+      }
+    },
+    {
+      "name": "East Timor",
+      "codes": ["TL", "TLS"],
+      "continent": "Asia",
+      "base": {
+        "Aw": 94.375,
+        "Cwb": 4.567
+      },
+      "extended": {
+        "Aw": 94.375,
+        "Cwbh": 4.567
+      }
+    },
+    {
+      "name": "Ecuador",
+      "codes": ["EC", "ECU"],
+      "continent": "South America",
+      "base": {
+        "Af": 41.376,
+        "Aw": 19.373,
+        "Cfb": 16.632,
+        "ET": 8.085,
+        "Am": 5.696,
+        "BSh": 4.434,
+        "Csb": 2.501,
+        "Cwb": 1.067,
+        "Cfc": 0.407,
+        "BWh": 0.355
+      },
+      "extended": {
+        "Af": 41.376,
+        "Aw": 17.681,
+        "Cfbh": 14.456,
+        "ET": 7.314,
+        "Am": 5.696,
+        "BShs": 4.434,
+        "Csbh": 2.501,
+        "Cfbsh": 2.176,
+        "As": 1.692,
+        "Cwbh": 1.067,
+        "ETs": 0.711,
+        "BWhs": 0.355,
+        "Cfch": 0.353
+      }
+    },
+    {
+      "name": "Egypt",
+      "codes": ["EG", "EGY"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 99.439,
+        "BWk": 0.548
+      },
+      "extended": {
+        "BWh": 69.387,
+        "BWhs": 30.051,
+        "BWks": 0.547
+      }
+    },
+    {
+      "name": "El Salvador",
+      "codes": ["SV", "SLV"],
+      "continent": "North America",
+      "base": {
+        "Aw": 98.556
+      },
+      "extended": {
+        "Aw": 98.556
+      }
+    },
+    {
+      "name": "Equatorial Guinea",
+      "codes": ["GQ", "GNQ"],
+      "continent": "Africa",
+      "base": {
+        "Am": 84.33,
+        "Af": 8.966,
+        "Aw": 5.65
+      },
+      "extended": {
+        "Am": 84.33,
+        "Af": 8.966,
+        "As": 5.086
+      }
+    },
+    {
+      "name": "Eritrea",
+      "codes": ["ER", "ERI"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 66.557,
+        "BSh": 30.605,
+        "BSk": 1.807,
+        "Aw": 0.427
+      },
+      "extended": {
+        "BWhw": 29.964,
+        "BWhs": 29.113,
+        "BShw": 21.912,
+        "BWh": 7.48,
+        "BShs": 5.355,
+        "BSh": 3.338,
+        "BSkw": 1.221,
+        "BSk": 0.587,
+        "Aw": 0.426
+      }
+    },
+    {
+      "name": "Estonia",
+      "codes": ["EE", "EST"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 100.0
+      },
+      "extended": {
+        "Dfb": 100.0
+      }
+    },
+    {
+      "name": "Eswatini",
+      "codes": ["SZ", "SWZ"],
+      "continent": "Africa",
+      "base": {
+        "BSh": 38.662,
+        "Cwa": 32.118,
+        "Cwb": 28.931
+      },
+      "extended": {
+        "BShw": 36.156,
+        "Cwa": 32.106,
+        "Cwbh": 22.361,
+        "Cwb": 6.57
+      }
+    },
+    {
+      "name": "Ethiopia",
+      "codes": ["ET", "ETH"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 32.308,
+        "BSh": 25.96,
+        "BWh": 18.014,
+        "Cwb": 15.177,
+        "Cfb": 5.186,
+        "Cwa": 1.66,
+        "Am": 1.252,
+        "Csb": 0.122,
+        "ET": 0.105,
+        "BSk": 0.075,
+        "Cwc": 0.046
+      },
+      "extended": {
+        "Aw": 30.722,
+        "BShs": 19.271,
+        "BWhs": 16.694,
+        "Cwbh": 15.177,
+        "BShw": 6.341,
+        "Cfbh": 4.968,
+        "Cwah": 1.66,
+        "As": 1.586,
+        "Am": 1.252,
+        "BWhw": 0.856,
+        "BWh": 0.464,
+        "BSh": 0.348,
+        "Cfbsh": 0.218,
+        "Csbh": 0.122,
+        "ET": 0.082,
+        "BSkw": 0.067,
+        "Cwch": 0.046
+      }
+    },
+    {
+      "name": "Falkland Islands",
+      "codes": ["FK", "FLK"],
+      "continent": "South America",
+      "base": {
+        "Cfc": 66.185,
+        "ET": 24.265,
+        "Csc": 9.55
+      },
+      "extended": {
+        "Cfci": 66.185,
+        "ET": 20.52,
+        "Csci": 9.55
+      }
+    },
+    {
+      "name": "Faroe Islands",
+      "codes": ["FO", "FRO"],
+      "continent": "Europe",
+      "base": {
+        "Cfc": 68.318
+      },
+      "extended": {
+        "Cfci": 68.318
+      }
+    },
+    {
+      "name": "Fiji",
+      "codes": ["FJ", "FJI"],
+      "continent": "Oceania",
+      "base": {
+        "Af": 68.137,
+        "Am": 31.807
+      },
+      "extended": {
+        "Af": 68.137,
+        "Am": 31.807
+      }
+    },
+    {
+      "name": "Finland",
+      "codes": ["FI", "FIN"],
+      "continent": "Europe",
+      "base": {
+        "Dfc": 73.954,
+        "Dfb": 26.002
+      },
+      "extended": {
+        "Dfc": 73.954,
+        "Dfb": 26.002
+      }
+    },
+    {
+      "name": "France",
+      "codes": ["FR", "FRA"],
+      "continent": "Europe",
+      "base": {
+        "Cfb": 71.878,
+        "Af": 6.793,
+        "Am": 6.777,
+        "Csa": 4.695,
+        "Cfa": 4.351,
+        "Dfb": 2.341,
+        "Dfc": 1.384,
+        "Csb": 1.185,
+        "ET": 0.477
+      },
+      "extended": {
+        "Cfb": 68.334,
+        "Af": 6.793,
+        "Am": 6.777,
+        "Csa": 4.695,
+        "Cfa": 4.157,
+        "Dfb": 2.257,
+        "Cfbh": 2.048,
+        "Dfc": 1.368,
+        "Csb": 0.899,
+        "Cfbi": 0.753,
+        "ET": 0.476,
+        "Cfbsh": 0.375,
+        "Cfbs": 0.369,
+        "Csbh": 0.285,
+        "Cfas": 0.194,
+        "Dfbs": 0.084
+      }
+    },
+    {
+      "name": "French Polynesia",
+      "codes": ["PF", "PYF"],
+      "continent": "Oceania",
+      "base": {
+        "Af": 99.516
+      },
+      "extended": {
+        "Af": 99.516
+      }
+    },
+    {
+      "name": "Gabon",
+      "codes": ["GA", "GAB"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 87.547,
+        "Am": 12.453
+      },
+      "extended": {
+        "Aw": 63.657,
+        "As": 23.89,
+        "Am": 12.453
+      }
+    },
+    {
+      "name": "Gambia",
+      "codes": ["GM", "GMB"],
+      "continent": "Africa",
+      "base": {
+        "BSh": 74.529,
+        "Aw": 25.471
+      },
+      "extended": {
+        "BShs": 74.529,
+        "Aw": 23.658
+      }
+    },
+    {
+      "name": "Georgia",
+      "codes": ["GE", "GEO"],
+      "continent": "Asia",
+      "base": {
+        "Dfb": 44.332,
+        "Cfa": 32.932,
+        "Dfc": 12.569,
+        "ET": 3.688,
+        "Cfb": 3.422,
+        "Dfa": 2.907
+      },
+      "extended": {
+        "Dfb": 44.332,
+        "Cfa": 32.932,
+        "Dfc": 12.569,
+        "ET": 3.688,
+        "Cfb": 3.174,
+        "Dfa": 2.907
+      }
+    },
+    {
+      "name": "Germany",
+      "codes": ["DE", "DEU"],
+      "continent": "Europe",
+      "base": {
+        "Cfb": 76.339,
+        "Dfb": 23.373,
+        "Dfc": 0.277
+      },
+      "extended": {
+        "Cfb": 76.339,
+        "Dfb": 23.373,
+        "Dfc": 0.277
+      }
+    },
+    {
+      "name": "Ghana",
+      "codes": ["GH", "GHA"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 96.875,
+        "Am": 3.125
+      },
+      "extended": {
+        "Aw": 96.875,
+        "Am": 3.125
+      }
+    },
+    {
+      "name": "Greece",
+      "codes": ["GR", "GRC"],
+      "continent": "Europe",
+      "base": {
+        "Csa": 62.954,
+        "Cfa": 17.712,
+        "Csb": 9.389,
+        "Dfb": 4.173,
+        "Dsb": 2.756,
+        "Cfb": 2.48
+      },
+      "extended": {
+        "Csa": 62.723,
+        "Cfa": 17.704,
+        "Csbh": 6.807,
+        "Dfb": 3.635,
+        "Dsb": 2.756,
+        "Csb": 2.582,
+        "Cfb": 1.796,
+        "Cfbh": 0.678,
+        "Dfbs": 0.538
+      }
+    },
+    {
+      "name": "Greenland",
+      "codes": ["GL", "GRL"],
+      "continent": "North America",
+      "base": {
+        "EF": 75.433,
+        "ET": 24.404,
+        "Dfc": 0.163
+      },
+      "extended": {
+        "EF": 51.444,
+        "EFs": 23.989,
+        "ET": 19.147,
+        "ETs": 5.257,
+        "Dfc": 0.163
+      }
+    },
+    {
+      "name": "Grenada",
+      "codes": ["GD", "GRD"],
+      "continent": "North America",
+      "base": {
+        "Am": 88.624
+      },
+      "extended": {
+        "Am": 88.624
+      }
+    },
+    {
+      "name": "Guatemala",
+      "codes": ["GT", "GTM"],
+      "continent": "North America",
+      "base": {
+        "Am": 30.952,
+        "Aw": 23.451,
+        "Af": 22.862,
+        "Cwb": 14.299,
+        "Cfb": 7.403,
+        "Csb": 0.675
+      },
+      "extended": {
+        "Am": 30.952,
+        "Aw": 23.116,
+        "Af": 22.862,
+        "Cwbh": 14.298,
+        "Cfbsh": 5.87,
+        "Cfbh": 1.526,
+        "Csbh": 0.675
+      }
+    },
+    {
+      "name": "Guinea",
+      "codes": ["GN", "GIN"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 88.456,
+        "Am": 11.543
+      },
+      "extended": {
+        "Aw": 88.456,
+        "Am": 11.543
+      }
+    },
+    {
+      "name": "Guinea-Bissau",
+      "codes": ["GW", "GNB"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 99.91
+      },
+      "extended": {
+        "Aw": 98.367
+      }
+    },
+    {
+      "name": "Guyana",
+      "codes": ["GY", "GUY"],
+      "continent": "South America",
+      "base": {
+        "Af": 74.404,
+        "Am": 22.144,
+        "Aw": 3.317
+      },
+      "extended": {
+        "Af": 74.404,
+        "Am": 22.144,
+        "Aw": 3.317
+      }
+    },
+    {
+      "name": "Haiti",
+      "codes": ["HT", "HTI"],
+      "continent": "North America",
+      "base": {
+        "Aw": 55.353,
+        "Af": 20.608,
+        "Am": 19.289,
+        "Cfb": 4.739
+      },
+      "extended": {
+        "Aw": 54.497,
+        "Af": 20.608,
+        "Am": 19.289,
+        "Cfbh": 4.633
+      }
+    },
+    {
+      "name": "Honduras",
+      "codes": ["HN", "HND"],
+      "continent": "North America",
+      "base": {
+        "Aw": 50.219,
+        "Am": 25.141,
+        "Af": 14.949,
+        "Cwb": 5.533,
+        "Cfb": 3.199,
+        "Csb": 0.929
+      },
+      "extended": {
+        "Aw": 43.214,
+        "Am": 25.141,
+        "Af": 14.949,
+        "As": 7.004,
+        "Cwbh": 5.533,
+        "Cfbsh": 3.198,
+        "Csbh": 0.929
+      }
+    },
+    {
+      "name": "Hong Kong",
+      "codes": ["HK", "HKG"],
+      "continent": "Asia",
+      "base": {
+        "Cwa": 100.0
+      },
+      "extended": {
+        "Cwa": 100.0
+      }
+    },
+    {
+      "name": "Hungary",
+      "codes": ["HU", "HUN"],
+      "continent": "Europe",
+      "base": {
+        "Dfa": 41.457,
+        "Cfa": 30.214,
+        "Dfb": 18.26,
+        "Cfb": 10.068
+      },
+      "extended": {
+        "Dfa": 41.457,
+        "Cfa": 30.214,
+        "Dfb": 18.26,
+        "Cfb": 10.068
+      }
+    },
+    {
+      "name": "Iceland",
+      "codes": ["IS", "ISL"],
+      "continent": "Europe",
+      "base": {
+        "ET": 75.611,
+        "Dfc": 17.157,
+        "Cfc": 6.951
+      },
+      "extended": {
+        "ET": 75.595,
+        "Dfc": 17.157,
+        "Cfci": 5.418,
+        "Cfc": 1.533
+      }
+    },
+    {
+      "name": "India",
+      "codes": ["IN", "IND"],
+      "continent": "Asia",
+      "base": {
+        "Aw": 33.937,
+        "BSh": 20.383,
+        "Csa": 17.985,
+        "Cwa": 11.325,
+        "BWh": 5.701,
+        "Am": 3.266,
+        "ET": 2.999,
+        "Cwb": 1.994,
+        "Dwb": 0.589,
+        "Dfc": 0.54,
+        "Dfb": 0.471,
+        "Dwc": 0.272,
+        "Cfa": 0.17,
+        "Cfb": 0.17,
+        "EF": 0.119,
+        "Af": 0.026,
+        "Dsc": 0.024
+      },
+      "extended": {
+        "Aw": 30.497,
+        "Csa": 17.895,
+        "BShs": 15.831,
+        "Cwa": 9.645,
+        "BWhw": 4.885,
+        "BShw": 4.552,
+        "As": 3.44,
+        "Am": 3.266,
+        "ET": 2.194,
+        "Cwbh": 1.993,
+        "Cwah": 1.678,
+        "BWhs": 0.816,
+        "ETw": 0.707,
+        "Dwb": 0.589,
+        "Dfc": 0.537,
+        "Dfb": 0.469,
+        "Dwc": 0.272,
+        "Cfah": 0.162,
+        "Cfbh": 0.158,
+        "EF": 0.103,
+        "ETs": 0.099,
+        "Csah": 0.09,
+        "Af": 0.026,
+        "Dsc": 0.024
+      }
+    },
+    {
+      "name": "Indonesia",
+      "codes": ["ID", "IDN"],
+      "continent": "Asia",
+      "base": {
+        "Af": 84.921,
+        "Am": 6.932,
+        "Cfb": 3.854,
+        "Aw": 3.705,
+        "ET": 0.459,
+        "Cwb": 0.09,
+        "Cfc": 0.039
+      },
+      "extended": {
+        "Af": 84.921,
+        "Am": 6.932,
+        "Cfbh": 3.812,
+        "Aw": 3.705,
+        "ET": 0.459,
+        "Cwbh": 0.09,
+        "Cfbsh": 0.041,
+        "Cfch": 0.039
+      }
+    },
+    {
+      "name": "Iran",
+      "codes": ["IR", "IRN"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 42.29,
+        "BSk": 18.591,
+        "Dsa": 9.833,
+        "BSh": 9.115,
+        "Csa": 7.443,
+        "BWk": 6.49,
+        "Dsb": 5.374,
+        "Dfb": 0.283,
+        "Cfa": 0.278,
+        "Dsc": 0.126,
+        "Csb": 0.076,
+        "Cfb": 0.058
+      },
+      "extended": {
+        "BWhs": 42.29,
+        "BSks": 18.58,
+        "Dsa": 9.833,
+        "BShs": 9.115,
+        "BWks": 6.49,
+        "Dsb": 5.374,
+        "Csah": 5.255,
+        "Csa": 2.188,
+        "Dfb": 0.258,
+        "Dsc": 0.126,
+        "Cfas": 0.101,
+        "Cfah": 0.084,
+        "Cfa": 0.081,
+        "Csbh": 0.074,
+        "Cfbh": 0.041
+      }
+    },
+    {
+      "name": "Iraq",
+      "codes": ["IQ", "IRQ"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 77.425,
+        "BSh": 10.66,
+        "Csa": 10.595,
+        "Dsa": 1.155,
+        "Dsb": 0.165
+      },
+      "extended": {
+        "BWhs": 77.425,
+        "BShs": 10.66,
+        "Csa": 8.878,
+        "Csah": 1.718,
+        "Dsa": 1.155,
+        "Dsb": 0.165
+      }
+    },
+    {
+      "name": "Ireland",
+      "codes": ["IE", "IRL"],
+      "continent": "Europe",
+      "base": {
+        "Cfb": 99.995
+      },
+      "extended": {
+        "Cfbi": 69.499,
+        "Cfb": 30.496
+      }
+    },
+    {
+      "name": "Israel",
+      "codes": ["IL", "ISR"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 44.46,
+        "Csa": 35.311,
+        "BSh": 17.17,
+        "BWk": 2.631
+      },
+      "extended": {
+        "BWhs": 44.46,
+        "Csa": 34.7,
+        "BShs": 17.17,
+        "BWks": 2.631
+      }
+    },
+    {
+      "name": "Italy",
+      "codes": ["IT", "ITA"],
+      "continent": "Europe",
+      "base": {
+        "Csa": 39.266,
+        "Cfa": 31.415,
+        "Cfb": 9.844,
+        "Dfb": 6.92,
+        "Csb": 4.906,
+        "Dfc": 4.638,
+        "ET": 2.347,
+        "BSk": 0.507
+      },
+      "extended": {
+        "Csa": 39.256,
+        "Cfa": 30.558,
+        "Dfb": 6.469,
+        "Cfb": 5.29,
+        "Dfc": 4.562,
+        "Csb": 2.628,
+        "Cfbs": 2.383,
+        "ET": 2.344,
+        "Csbh": 2.277,
+        "Cfbh": 1.435,
+        "Cfas": 0.857,
+        "Cfbsh": 0.735,
+        "BSk": 0.469,
+        "Dfbs": 0.451
+      }
+    },
+    {
+      "name": "Ivory Coast",
+      "codes": ["CI", "CIV"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 96.283,
+        "Am": 3.24,
+        "Af": 0.477
+      },
+      "extended": {
+        "Aw": 96.283,
+        "Am": 3.24,
+        "Af": 0.477
+      }
+    },
+    {
+      "name": "Jamaica",
+      "codes": ["JM", "JAM"],
+      "continent": "North America",
+      "base": {
+        "Am": 47.255,
+        "Af": 31.367,
+        "Aw": 20.289
+      },
+      "extended": {
+        "Am": 47.255,
+        "Af": 31.367,
+        "Aw": 20.289
+      }
+    },
+    {
+      "name": "Japan",
+      "codes": ["JP", "JPN"],
+      "continent": "Asia",
+      "base": {
+        "Cfa": 54.211,
+        "Dfb": 31.01,
+        "Dfa": 13.914,
+        "Dfc": 0.649
+      },
+      "extended": {
+        "Cfa": 53.326,
+        "Dfb": 31.01,
+        "Dfa": 13.913,
+        "Dfc": 0.649,
+        "Cfas": 0.347,
+        "Cfah": 0.341,
+        "Cfai": 0.197
+      }
+    },
+    {
+      "name": "Jordan",
+      "codes": ["JO", "JOR"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 80.559,
+        "BWk": 6.124,
+        "BSk": 5.43,
+        "BSh": 5.334,
+        "Csa": 2.553
+      },
+      "extended": {
+        "BWhs": 80.559,
+        "BWks": 6.124,
+        "BSks": 5.43,
+        "BShs": 5.334,
+        "Csa": 2.281
+      }
+    },
+    {
+      "name": "Kazakhstan",
+      "codes": ["KZ", "KAZ"],
+      "continent": "Asia",
+      "base": {
+        "BSk": 34.257,
+        "Dfb": 33.816,
+        "BWk": 18.24,
+        "Dfa": 8.738,
+        "Dfc": 1.939,
+        "Dsa": 1.753,
+        "ET": 0.722,
+        "Dsb": 0.276,
+        "Csa": 0.212,
+        "Dsc": 0.043
+      },
+      "extended": {
+        "Dfb": 33.816,
+        "BSk": 24.223,
+        "BWks": 11.339,
+        "BSks": 10.034,
+        "Dfa": 8.738,
+        "BWk": 6.901,
+        "Dfc": 1.939,
+        "Dsa": 1.753,
+        "ET": 0.703,
+        "Dsb": 0.276,
+        "Csa": 0.212,
+        "Dsc": 0.043
+      }
+    },
+    {
+      "name": "Kenya",
+      "codes": ["KE", "KEN"],
+      "continent": "Africa",
+      "base": {
+        "BSh": 48.908,
+        "Aw": 20.587,
+        "BWh": 14.294,
+        "Cfb": 9.211,
+        "Csb": 2.422,
+        "Af": 2.173,
+        "Am": 1.697,
+        "Cwb": 0.576,
+        "ET": 0.092
+      },
+      "extended": {
+        "BShs": 42.562,
+        "BWhs": 13.489,
+        "Aw": 12.551,
+        "As": 8.035,
+        "Cfbh": 5.204,
+        "BSh": 4.76,
+        "Cfbsh": 4.007,
+        "Csbh": 2.422,
+        "Af": 2.173,
+        "Am": 1.697,
+        "BShw": 1.585,
+        "BWh": 0.773,
+        "Cwbh": 0.576
+      }
+    },
+    {
+      "name": "Kiribati",
+      "codes": ["KI", "KIR"],
+      "continent": "Oceania",
+      "base": {
+        "Af": 100.0
+      },
+      "extended": {
+        "Af": 100.0
+      }
+    },
+    {
+      "name": "Kosovo",
+      "codes": ["XK"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 41.249,
+        "Cfa": 37.234,
+        "Cfb": 16.245,
+        "Dfc": 4.759
+      },
+      "extended": {
+        "Dfb": 40.52,
+        "Cfa": 34.186,
+        "Cfb": 15.69,
+        "Dfc": 4.742
+      }
+    },
+    {
+      "name": "Kuwait",
+      "codes": ["KW", "KWT"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 100.0
+      },
+      "extended": {
+        "BWhs": 100.0
+      }
+    },
+    {
+      "name": "Kyrgyzstan",
+      "codes": ["KG", "KGZ"],
+      "continent": "Asia",
+      "base": {
+        "ET": 34.248,
+        "Dfc": 19.472,
+        "Dfb": 15.019,
+        "Dsb": 10.52,
+        "BSk": 9.339,
+        "Dsa": 5.201,
+        "Dsc": 3.716,
+        "Dfa": 1.335,
+        "Dwc": 0.574,
+        "EF": 0.462
+      },
+      "extended": {
+        "ET": 24.635,
+        "Dfc": 19.472,
+        "Dfb": 15.019,
+        "Dsb": 10.52,
+        "ETw": 7.108,
+        "Dsa": 5.201,
+        "BSk": 4.617,
+        "BSks": 4.523,
+        "Dsc": 3.716,
+        "ETs": 2.505,
+        "Dfa": 1.335,
+        "Dwc": 0.574
+      }
+    },
+    {
+      "name": "Laos",
+      "codes": ["LA", "LAO"],
+      "continent": "Asia",
+      "base": {
+        "Aw": 38.937,
+        "Cwa": 37.75,
+        "Am": 19.806,
+        "Cwb": 3.203,
+        "Cfa": 0.277
+      },
+      "extended": {
+        "Aw": 38.937,
+        "Cwa": 20.491,
+        "Am": 19.806,
+        "Cwah": 17.258,
+        "Cwbh": 3.203
+      }
+    },
+    {
+      "name": "Latvia",
+      "codes": ["LV", "LVA"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 100.0
+      },
+      "extended": {
+        "Dfb": 100.0
+      }
+    },
+    {
+      "name": "Lebanon",
+      "codes": ["LB", "LBN"],
+      "continent": "Asia",
+      "base": {
+        "Csa": 77.032,
+        "Csb": 15.827,
+        "Dsb": 7.055
+      },
+      "extended": {
+        "Csa": 51.375,
+        "Csah": 25.656,
+        "Csbh": 15.827,
+        "Dsb": 7.055
+      }
+    },
+    {
+      "name": "Lesotho",
+      "codes": ["LS", "LSO"],
+      "continent": "Africa",
+      "base": {
+        "Cwb": 60.472,
+        "Cfb": 30.043,
+        "Dwc": 4.083,
+        "BSk": 2.867
+      },
+      "extended": {
+        "Cwbh": 60.472,
+        "Cfbh": 30.043,
+        "Dwc": 4.083,
+        "BSkw": 1.828
+      }
+    },
+    {
+      "name": "Liberia",
+      "codes": ["LR", "LBR"],
+      "continent": "Africa",
+      "base": {
+        "Am": 75.208,
+        "Af": 13.729,
+        "Aw": 11.064
+      },
+      "extended": {
+        "Am": 75.208,
+        "Af": 13.729,
+        "Aw": 11.064
+      }
+    },
+    {
+      "name": "Libya",
+      "codes": ["LY", "LBY"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 97.603,
+        "BSh": 1.826,
+        "Csa": 0.411,
+        "BSk": 0.131
+      },
+      "extended": {
+        "BWh": 52.786,
+        "BWhs": 44.804,
+        "BShs": 1.826,
+        "Csa": 0.411,
+        "BSks": 0.131
+      }
+    },
+    {
+      "name": "Liechtenstein",
+      "codes": ["LI", "LIE"],
+      "continent": "Europe",
+      "base": {
+        "Cfb": 58.27
+      },
+      "extended": {
+        "Cfb": 58.27
+      }
+    },
+    {
+      "name": "Lithuania",
+      "codes": ["LT", "LTU"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 100.0
+      },
+      "extended": {
+        "Dfb": 100.0
+      }
+    },
+    {
+      "name": "Luxembourg",
+      "codes": ["LU", "LUX"],
+      "continent": "Europe",
+      "base": {
+        "Cfb": 100.0
+      },
+      "extended": {
+        "Cfb": 100.0
+      }
+    },
+    {
+      "name": "Madagascar",
+      "codes": ["MG", "MDG"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 42.509,
+        "BSh": 12.342,
+        "Cwa": 11.766,
+        "Cwb": 10.928,
+        "Af": 8.056,
+        "Cfa": 6.5,
+        "Am": 4.285,
+        "Cfb": 2.947,
+        "Csb": 0.511,
+        "Csa": 0.156
+      },
+      "extended": {
+        "Aw": 42.509,
+        "BShw": 12.092,
+        "Cwbh": 10.833,
+        "Cwa": 8.289,
+        "Af": 8.056,
+        "Cfa": 5.846,
+        "Am": 4.285,
+        "Cwah": 3.477,
+        "Cfbh": 1.968,
+        "Cfas": 0.574,
+        "Csbh": 0.509,
+        "Cfb": 0.503,
+        "BSh": 0.247,
+        "Cfbsh": 0.227,
+        "Cfbhi": 0.153,
+        "Cwb": 0.09,
+        "Csa": 0.089
+      }
+    },
+    {
+      "name": "Malawi",
+      "codes": ["MW", "MWI"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 49.422,
+        "Csa": 29.098,
+        "Cwa": 10.078,
+        "Csb": 8.561,
+        "BSh": 1.679,
+        "Cwb": 1.162
+      },
+      "extended": {
+        "Aw": 49.422,
+        "Csah": 26.942,
+        "Csbh": 8.561,
+        "Cwah": 6.177,
+        "Cwa": 3.901,
+        "Csa": 2.156,
+        "BShw": 1.679,
+        "Cwbh": 1.161
+      }
+    },
+    {
+      "name": "Malaysia",
+      "codes": ["MY", "MYS"],
+      "continent": "Asia",
+      "base": {
+        "Af": 98.307,
+        "Am": 1.03,
+        "Cfb": 0.652
+      },
+      "extended": {
+        "Af": 98.307,
+        "Am": 1.03,
+        "Cfbh": 0.652
+      }
+    },
+    {
+      "name": "Mali",
+      "codes": ["ML", "MLI"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 69.991,
+        "BSh": 18.073,
+        "Aw": 11.936
+      },
+      "extended": {
+        "BWhs": 66.642,
+        "BShs": 15.963,
+        "Aw": 11.936,
+        "BWhw": 3.349,
+        "BShw": 2.11
+      }
+    },
+    {
+      "name": "Malta",
+      "codes": ["MT", "MLT"],
+      "continent": "Europe",
+      "base": {
+        "Csa": 100.0
+      },
+      "extended": {
+        "Csa": 100.0
+      }
+    },
+    {
+      "name": "Mauritania",
+      "codes": ["MR", "MRT"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 99.094,
+        "BSh": 0.906
+      },
+      "extended": {
+        "BWhs": 96.459,
+        "BWhw": 2.635,
+        "BShs": 0.906
+      }
+    },
+    {
+      "name": "Mauritius",
+      "codes": ["MU", "MUS"],
+      "continent": "Africa",
+      "base": {
+        "Am": 52.791,
+        "Af": 38.398
+      },
+      "extended": {
+        "Am": 52.791,
+        "Af": 38.398
+      }
+    },
+    {
+      "name": "Mexico",
+      "codes": ["MX", "MEX"],
+      "continent": "North America",
+      "base": {
+        "BSh": 20.806,
+        "Aw": 20.719,
+        "BWh": 17.122,
+        "BSk": 11.594,
+        "Csb": 9.402,
+        "Csa": 7.18,
+        "Am": 4.234,
+        "Cwb": 3.174,
+        "Cfa": 1.736,
+        "Cfb": 1.223,
+        "Cwa": 1.184,
+        "Af": 1.128,
+        "BWk": 0.461
+      },
+      "extended": {
+        "Aw": 14.716,
+        "BWhs": 13.555,
+        "BShs": 11.294,
+        "Csbh": 9.4,
+        "BSks": 7.716,
+        "BSh": 7.608,
+        "Csah": 6.018,
+        "As": 6.003,
+        "Am": 4.234,
+        "Cwbh": 3.174,
+        "BWh": 2.916,
+        "BSk": 2.428,
+        "BShw": 1.904,
+        "BSkw": 1.45,
+        "Cfa": 1.335,
+        "Csa": 1.162,
+        "Af": 1.128,
+        "Cfbh": 0.88,
+        "Cwa": 0.874,
+        "BWhw": 0.651,
+        "BWks": 0.444,
+        "Cfbsh": 0.342,
+        "Cwah": 0.31,
+        "Cfash": 0.193,
+        "Cfah": 0.139,
+        "Cfas": 0.069
+      }
+    },
+    {
+      "name": "Micronesia",
+      "codes": ["FM", "FSM"],
+      "continent": "Oceania",
+      "base": {
+        "Af": 100.0
+      },
+      "extended": {
+        "Af": 100.0
+      }
+    },
+    {
+      "name": "Moldova",
+      "codes": ["MD", "MDA"],
+      "continent": "Europe",
+      "base": {
+        "Dfa": 60.594,
+        "Dfb": 39.406
+      },
+      "extended": {
+        "Dfa": 60.594,
+        "Dfb": 39.406
+      }
+    },
+    {
+      "name": "Monaco",
+      "codes": ["MC", "MCO"],
+      "continent": "Europe",
+      "base": {
+        "Csa": 75.006
+      },
+      "extended": {
+        "Csa": 75.006
+      }
+    },
+    {
+      "name": "Mongolia",
+      "codes": ["MN", "MNG"],
+      "continent": "Asia",
+      "base": {
+        "BWk": 39.906,
+        "BSk": 33.075,
+        "Dwc": 18.592,
+        "Dwb": 5.382,
+        "ET": 2.586,
+        "Dfc": 0.201,
+        "Dsb": 0.181,
+        "Dfb": 0.074
+      },
+      "extended": {
+        "BWkw": 39.056,
+        "BSkw": 32.565,
+        "Dwc": 18.592,
+        "Dwb": 5.382,
+        "ETw": 2.231,
+        "BWk": 0.849,
+        "BSk": 0.5,
+        "ET": 0.354,
+        "Dfc": 0.201,
+        "Dsb": 0.181,
+        "Dfb": 0.074
+      }
+    },
+    {
+      "name": "Montenegro",
+      "codes": ["ME", "MNE"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 56.355,
+        "Cfb": 18.894,
+        "Cfa": 13.927,
+        "Dfc": 6.752,
+        "Csa": 4.039
+      },
+      "extended": {
+        "Dfbs": 29.054,
+        "Dfb": 27.301,
+        "Cfas": 13.927,
+        "Cfbs": 13.014,
+        "Cfbsh": 4.558,
+        "Dfcs": 4.171,
+        "Csa": 4.039
+      }
+    },
+    {
+      "name": "Morocco",
+      "codes": ["MA", "MAR"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 52.633,
+        "Csa": 17.109,
+        "BSh": 10.746,
+        "BSk": 10.456,
+        "BWk": 5.369,
+        "Csb": 2.644,
+        "Dsb": 0.982
+      },
+      "extended": {
+        "BWhs": 52.633,
+        "Csa": 12.5,
+        "BShs": 10.678,
+        "BSks": 10.456,
+        "BWks": 5.369,
+        "Csah": 4.608,
+        "Csbh": 2.642,
+        "Dsb": 0.982
+      }
+    },
+    {
+      "name": "Mozambique",
+      "codes": ["MZ", "MOZ"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 68.595,
+        "BSh": 21.916,
+        "Csa": 4.454,
+        "Cwa": 4.333,
+        "Cwb": 0.455,
+        "Csb": 0.247
+      },
+      "extended": {
+        "Aw": 68.417,
+        "BShw": 19.218,
+        "Cwa": 3.443,
+        "Csah": 2.292,
+        "BShs": 2.2,
+        "Csa": 2.162,
+        "Cwah": 0.89,
+        "BSh": 0.497,
+        "Cwbh": 0.443,
+        "Csbh": 0.247,
+        "As": 0.178
+      }
+    },
+    {
+      "name": "Myanmar",
+      "codes": ["MM", "MMR"],
+      "continent": "Asia",
+      "base": {
+        "Cwa": 36.462,
+        "Aw": 31.259,
+        "Am": 21.461,
+        "Cwb": 6.955,
+        "Csa": 1.861,
+        "BSh": 1.228,
+        "Dwb": 0.349,
+        "ET": 0.249,
+        "Dwc": 0.107
+      },
+      "extended": {
+        "Aw": 31.259,
+        "Cwa": 23.005,
+        "Am": 21.461,
+        "Cwah": 13.457,
+        "Cwbh": 6.955,
+        "Csa": 1.54,
+        "BShs": 1.228,
+        "Dwb": 0.349,
+        "Csah": 0.321,
+        "ETw": 0.249,
+        "Dwc": 0.107
+      }
+    },
+    {
+      "name": "Namibia",
+      "codes": ["NA", "NAM"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 56.981,
+        "BSh": 39.425,
+        "BWk": 3.349,
+        "BSk": 0.244
+      },
+      "extended": {
+        "BWhs": 33.307,
+        "BShw": 32.715,
+        "BWhw": 22.763,
+        "BShs": 6.71,
+        "BWks": 3.197,
+        "BWh": 0.911,
+        "BSks": 0.23,
+        "BWkw": 0.149
+      }
+    },
+    {
+      "name": "Nepal",
+      "codes": ["NP", "NPL"],
+      "continent": "Asia",
+      "base": {
+        "Cwa": 48.796,
+        "Cwb": 19.934,
+        "ET": 17.492,
+        "Dwb": 7.583,
+        "Dwc": 3.593,
+        "Csa": 1.93,
+        "EF": 0.64
+      },
+      "extended": {
+        "Cwa": 34.375,
+        "Cwbh": 19.934,
+        "ETw": 17.06,
+        "Cwah": 14.421,
+        "Dwb": 7.583,
+        "Dwc": 3.593,
+        "Csa": 1.93,
+        "EFw": 0.64,
+        "ET": 0.384
+      }
+    },
+    {
+      "name": "Netherlands",
+      "codes": ["NL", "NLD"],
+      "continent": "Europe",
+      "base": {
+        "Cfb": 99.823
+      },
+      "extended": {
+        "Cfb": 99.823
+      }
+    },
+    {
+      "name": "New Caledonia",
+      "codes": ["NC", "NCL"],
+      "continent": "Oceania",
+      "base": {
+        "Aw": 29.135,
+        "Af": 26.966,
+        "Am": 26.141,
+        "Cfa": 15.188
+      },
+      "extended": {
+        "Af": 26.966,
+        "Am": 26.141,
+        "Aw": 16.277,
+        "As": 12.858,
+        "Cfa": 12.628
+      }
+    },
+    {
+      "name": "New Zealand",
+      "codes": ["NZ", "NZL"],
+      "continent": "Oceania",
+      "base": {
+        "Cfb": 85.364,
+        "ET": 5.712,
+        "Cfc": 4.691,
+        "Dfc": 4.168
+      },
+      "extended": {
+        "Cfb": 71.701,
+        "Cfbi": 10.919,
+        "ET": 5.712,
+        "Dfc": 4.168,
+        "Cfbh": 2.739,
+        "Cfch": 2.472,
+        "Cfc": 1.199,
+        "Cfci": 0.899
+      }
+    },
+    {
+      "name": "Nicaragua",
+      "codes": ["NI", "NIC"],
+      "continent": "North America",
+      "base": {
+        "Am": 45.379,
+        "Aw": 37.55,
+        "Af": 16.825
+      },
+      "extended": {
+        "Am": 45.379,
+        "Aw": 37.549,
+        "Af": 16.825
+      }
+    },
+    {
+      "name": "Niger",
+      "codes": ["NE", "NER"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 92.735,
+        "BSh": 7.262
+      },
+      "extended": {
+        "BWhw": 48.017,
+        "BWhs": 39.374,
+        "BShw": 6.027,
+        "BWh": 5.344,
+        "BShs": 1.235
+      }
+    },
+    {
+      "name": "Nigeria",
+      "codes": ["NG", "NGA"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 69.142,
+        "BSh": 20.386,
+        "Am": 7.584,
+        "BWh": 2.738,
+        "Cwb": 0.077,
+        "Cwa": 0.073
+      },
+      "extended": {
+        "Aw": 69.142,
+        "BShw": 16.359,
+        "Am": 7.584,
+        "BShs": 4.027,
+        "BWhs": 2.52,
+        "BWhw": 0.218,
+        "Cwbh": 0.077,
+        "Cwah": 0.073
+      }
+    },
+    {
+      "name": "North Korea",
+      "codes": ["KP", "PRK"],
+      "continent": "Asia",
+      "base": {
+        "Dwa": 48.857,
+        "Dwb": 43.411,
+        "Dwc": 5.681,
+        "Dfa": 1.361,
+        "Dfb": 0.689
+      },
+      "extended": {
+        "Dwa": 48.857,
+        "Dwb": 43.411,
+        "Dwc": 5.681,
+        "Dfa": 1.361,
+        "Dfb": 0.689
+      }
+    },
+    {
+      "name": "North Macedonia",
+      "codes": ["MK", "MKD"],
+      "continent": "Europe",
+      "base": {
+        "Cfa": 48.899,
+        "Dfb": 37.174,
+        "Cfb": 6.607,
+        "Dfc": 2.539,
+        "Csa": 2.252
+      },
+      "extended": {
+        "Cfa": 48.881,
+        "Dfb": 33.871,
+        "Cfb": 6.351,
+        "Dfbs": 3.302,
+        "Csa": 2.252,
+        "Dfc": 2.198
+      }
+    },
+    {
+      "name": "Northern Cyprus",
+      "codes": [],
+      "continent": "Asia",
+      "base": {
+        "Csa": 62.276,
+        "BSh": 37.724
+      },
+      "extended": {
+        "Csa": 62.276,
+        "BShs": 37.724
+      }
+    },
+    {
+      "name": "Norway",
+      "codes": ["NO", "NOR"],
+      "continent": "Europe",
+      "base": {
+        "Dfc": 58.663,
+        "ET": 22.986,
+        "Dfb": 13.264,
+        "Cfb": 3.648,
+        "EF": 1.048,
+        "Dsc": 0.204,
+        "Cfc": 0.187
+      },
+      "extended": {
+        "Dfc": 57.976,
+        "ET": 16.789,
+        "Dfb": 13.264,
+        "ETs": 6.197,
+        "Cfb": 3.266,
+        "Dfcs": 0.686,
+        "EF": 0.548,
+        "EFs": 0.5,
+        "Cfbi": 0.382,
+        "Dsc": 0.204
+      }
+    },
+    {
+      "name": "Oman",
+      "codes": ["OM", "OMN"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 99.674,
+        "BSh": 0.216
+      },
+      "extended": {
+        "BWhs": 94.645,
+        "BWh": 4.463,
+        "BWhw": 0.566,
+        "BShs": 0.216
+      }
+    },
+    {
+      "name": "Pakistan",
+      "codes": ["PK", "PAK"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 64.392,
+        "BSh": 8.954,
+        "ET": 5.619,
+        "Cfa": 4.477,
+        "BSk": 3.959,
+        "Cwa": 3.016,
+        "Dfb": 1.924,
+        "Dfc": 1.89,
+        "BWk": 1.736,
+        "Csa": 1.181,
+        "Dsc": 0.805,
+        "EF": 0.799,
+        "Dsb": 0.713,
+        "Dsa": 0.244,
+        "Cfb": 0.219
+      },
+      "extended": {
+        "BWhw": 35.214,
+        "BWhs": 28.432,
+        "BShw": 7.288,
+        "ET": 3.908,
+        "Cwa": 2.858,
+        "BSks": 2.843,
+        "Cfah": 2.208,
+        "Cfa": 2.179,
+        "Dfc": 1.786,
+        "Dfb": 1.766,
+        "BWks": 1.715,
+        "ETs": 1.664,
+        "BShs": 1.475,
+        "Dsc": 0.805,
+        "Csa": 0.793,
+        "BWh": 0.747,
+        "Dsb": 0.713,
+        "BSkw": 0.651,
+        "EF": 0.598,
+        "BSk": 0.465,
+        "Csah": 0.388,
+        "Dsa": 0.244,
+        "Cfbh": 0.213,
+        "BSh": 0.192,
+        "EFs": 0.174,
+        "Dfbs": 0.158,
+        "Cwah": 0.158,
+        "Dfcs": 0.105,
+        "Cfash": 0.09
+      }
+    },
+    {
+      "name": "Palau",
+      "codes": ["PW", "PLW"],
+      "continent": "Oceania",
+      "base": {
+        "Af": 100.0
+      },
+      "extended": {
+        "Af": 100.0
+      }
+    },
+    {
+      "name": "Palestine",
+      "codes": ["PS", "PSE"],
+      "continent": "Asia",
+      "base": {
+        "Csa": 82.837,
+        "BSh": 17.099
+      },
+      "extended": {
+        "Csa": 82.837,
+        "BShs": 17.099
+      }
+    },
+    {
+      "name": "Panama",
+      "codes": ["PA", "PAN"],
+      "continent": "North America",
+      "base": {
+        "Am": 66.188,
+        "Af": 18.459,
+        "Aw": 11.672,
+        "Cfb": 3.466
+      },
+      "extended": {
+        "Am": 66.188,
+        "Af": 18.459,
+        "Aw": 11.672,
+        "Cfbh": 2.841
+      }
+    },
+    {
+      "name": "Papua New Guinea",
+      "codes": ["PG", "PNG"],
+      "continent": "Oceania",
+      "base": {
+        "Af": 78.334,
+        "Cfb": 15.359,
+        "Am": 5.332,
+        "ET": 0.699,
+        "Aw": 0.156,
+        "Cfc": 0.119
+      },
+      "extended": {
+        "Af": 78.334,
+        "Cfbh": 15.356,
+        "Am": 5.332,
+        "ET": 0.699,
+        "Aw": 0.156,
+        "Cfch": 0.119
+      }
+    },
+    {
+      "name": "Paraguay",
+      "codes": ["PY", "PRY"],
+      "continent": "South America",
+      "base": {
+        "Aw": 32.896,
+        "Cfa": 32.219,
+        "BSh": 25.887,
+        "Am": 8.101,
+        "Cwa": 0.654,
+        "Af": 0.244
+      },
+      "extended": {
+        "Aw": 32.896,
+        "Cfa": 32.219,
+        "BShw": 21.478,
+        "Am": 8.101,
+        "BSh": 4.409,
+        "Cwa": 0.654,
+        "Af": 0.244
+      }
+    },
+    {
+      "name": "Peru",
+      "codes": ["PE", "PER"],
+      "continent": "South America",
+      "base": {
+        "Af": 41.24,
+        "ET": 19.309,
+        "Am": 11.793,
+        "BWh": 7.586,
+        "Cfb": 6.519,
+        "Cwb": 4.186,
+        "BWk": 2.832,
+        "Aw": 2.701,
+        "BSk": 1.867,
+        "BSh": 0.916,
+        "Cwc": 0.754,
+        "Csb": 0.143,
+        "Cfc": 0.128
+      },
+      "extended": {
+        "Af": 41.24,
+        "ETw": 16.534,
+        "Am": 11.793,
+        "Cfbh": 6.519,
+        "BWhs": 4.498,
+        "Cwbh": 4.186,
+        "Aw": 2.701,
+        "ET": 2.483,
+        "BWhw": 2.458,
+        "BWkw": 1.564,
+        "BSkw": 1.555,
+        "BWks": 1.196,
+        "Cwch": 0.754,
+        "BWh": 0.63,
+        "BShs": 0.589,
+        "BSks": 0.305,
+        "ETs": 0.292,
+        "BShw": 0.281,
+        "Csbh": 0.143,
+        "Cfch": 0.128,
+        "BWk": 0.072,
+        "BSh": 0.046
+      }
+    },
+    {
+      "name": "Philippines",
+      "codes": ["PH", "PHL"],
+      "continent": "Asia",
+      "base": {
+        "Af": 65.368,
+        "Am": 27.356,
+        "Aw": 4.631,
+        "Cfb": 1.257,
+        "Cwb": 1.124,
+        "Cfa": 0.234
+      },
+      "extended": {
+        "Af": 65.368,
+        "Am": 27.356,
+        "Aw": 4.631,
+        "Cwbh": 1.124,
+        "Cfbh": 1.09
+      }
+    },
+    {
+      "name": "Poland",
+      "codes": ["PL", "POL"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 91.796,
+        "Cfb": 7.959,
+        "Dfc": 0.235
+      },
+      "extended": {
+        "Dfb": 91.796,
+        "Cfb": 7.959,
+        "Dfc": 0.235
+      }
+    },
+    {
+      "name": "Portugal",
+      "codes": ["PT", "PRT"],
+      "continent": "Europe",
+      "base": {
+        "Csa": 61.886,
+        "Csb": 38.112
+      },
+      "extended": {
+        "Csa": 61.885,
+        "Csb": 34.339,
+        "Csbi": 1.905,
+        "Csbh": 1.662
+      }
+    },
+    {
+      "name": "Puerto Rico",
+      "codes": ["PR", "PRI"],
+      "continent": "North America",
+      "base": {
+        "Af": 82.656,
+        "Am": 8.907,
+        "Aw": 8.405
+      },
+      "extended": {
+        "Af": 82.656,
+        "Am": 8.907,
+        "Aw": 8.405
+      }
+    },
+    {
+      "name": "Qatar",
+      "codes": ["QA", "QAT"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 100.0
+      },
+      "extended": {
+        "BWhs": 100.0
+      }
+    },
+    {
+      "name": "Republic of the Congo",
+      "codes": ["CG", "COG"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 60.506,
+        "Am": 30.427,
+        "Af": 9.067
+      },
+      "extended": {
+        "Aw": 57.482,
+        "Am": 30.427,
+        "Af": 9.067,
+        "As": 3.024
+      }
+    },
+    {
+      "name": "Romania",
+      "codes": ["RO", "ROU"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 50.007,
+        "Dfa": 30.929,
+        "Cfa": 13.841,
+        "Dfc": 3.843,
+        "BSk": 0.962,
+        "Cfb": 0.355
+      },
+      "extended": {
+        "Dfb": 50.007,
+        "Dfa": 30.929,
+        "Cfa": 13.841,
+        "Dfc": 3.843,
+        "BSk": 0.962,
+        "Cfb": 0.355
+      }
+    },
+    {
+      "name": "Russia",
+      "codes": ["RU", "RUS"],
+      "continent": "Europe",
+      "base": {
+        "Dfc": 52.429,
+        "Dfb": 19.332,
+        "Dwc": 10.253,
+        "ET": 6.315,
+        "Dwb": 3.047,
+        "Dfa": 2.717,
+        "Dsc": 2.707,
+        "Dfd": 0.99,
+        "Dwd": 0.989,
+        "BSk": 0.484,
+        "Cfa": 0.325,
+        "EF": 0.179,
+        "Dwa": 0.123,
+        "Dsd": 0.051,
+        "Dsb": 0.041,
+        "Cfb": 0.017
+      },
+      "extended": {
+        "Dfc": 52.304,
+        "Dfb": 19.332,
+        "Dwc": 10.253,
+        "ET": 5.03,
+        "Dwb": 3.047,
+        "Dfa": 2.717,
+        "Dsc": 2.707,
+        "Dfd": 0.99,
+        "Dwd": 0.989,
+        "ETs": 0.756,
+        "ETw": 0.53,
+        "BSk": 0.345,
+        "Cfa": 0.325,
+        "EF": 0.178,
+        "BSkw": 0.139,
+        "Dfcs": 0.125,
+        "Dwa": 0.123,
+        "Dsd": 0.051,
+        "Dsb": 0.041,
+        "Cfb": 0.017
+      }
+    },
+    {
+      "name": "Rwanda",
+      "codes": ["RW", "RWA"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 70.743,
+        "Cfb": 14.758,
+        "Cwb": 14.223
+      },
+      "extended": {
+        "Aw": 70.743,
+        "Cfbh": 14.758,
+        "Cwbh": 14.223
+      }
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "codes": ["KN", "KNA"],
+      "continent": "North America",
+      "base": {
+        "Am": 100.0
+      },
+      "extended": {
+        "Am": 100.0
+      }
+    },
+    {
+      "name": "Saint Lucia",
+      "codes": ["LC", "LCA"],
+      "continent": "North America",
+      "base": {
+        "Af": 100.0
+      },
+      "extended": {
+        "Af": 100.0
+      }
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "codes": ["VC", "VCT"],
+      "continent": "North America",
+      "base": {
+        "Af": 100.0
+      },
+      "extended": {
+        "Af": 100.0
+      }
+    },
+    {
+      "name": "Samoa",
+      "codes": ["WS", "WSM"],
+      "continent": "Oceania",
+      "base": {
+        "Af": 97.059
+      },
+      "extended": {
+        "Af": 97.059
+      }
+    },
+    {
+      "name": "San Marino",
+      "codes": ["SM", "SMR"],
+      "continent": "Europe",
+      "base": {
+        "Cfa": 100.0
+      },
+      "extended": {
+        "Cfa": 100.0
+      }
+    },
+    {
+      "name": "Saudi Arabia",
+      "codes": ["SA", "SAU"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 99.698,
+        "BSh": 0.126,
+        "BWk": 0.115,
+        "BSk": 0.06
+      },
+      "extended": {
+        "BWhs": 98.43,
+        "BWh": 1.091,
+        "BWhw": 0.178,
+        "BWks": 0.11,
+        "BSh": 0.105,
+        "BSk": 0.056
+      }
+    },
+    {
+      "name": "Senegal",
+      "codes": ["SN", "SEN"],
+      "continent": "Africa",
+      "base": {
+        "BSh": 54.111,
+        "Aw": 24.169,
+        "BWh": 21.72
+      },
+      "extended": {
+        "BShs": 54.111,
+        "Aw": 23.238,
+        "BWhs": 21.72,
+        "As": 0.93
+      }
+    },
+    {
+      "name": "Serbia",
+      "codes": ["RS", "SRB"],
+      "continent": "Europe",
+      "base": {
+        "Cfa": 59.318,
+        "Dfb": 31.396,
+        "Cfb": 8.128,
+        "Dfa": 1.031
+      },
+      "extended": {
+        "Cfa": 59.318,
+        "Dfb": 31.396,
+        "Cfb": 8.128,
+        "Dfa": 1.031
+      }
+    },
+    {
+      "name": "Sierra Leone",
+      "codes": ["SL", "SLE"],
+      "continent": "Africa",
+      "base": {
+        "Am": 74.695,
+        "Aw": 25.293
+      },
+      "extended": {
+        "Am": 74.695,
+        "Aw": 25.293
+      }
+    },
+    {
+      "name": "Singapore",
+      "codes": ["SG", "SGP"],
+      "continent": "Asia",
+      "base": {
+        "Af": 100.0
+      },
+      "extended": {
+        "Af": 100.0
+      }
+    },
+    {
+      "name": "Slovakia",
+      "codes": ["SK", "SVK"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 84.561,
+        "Dfc": 4.56,
+        "Cfa": 4.464,
+        "Cfb": 3.31,
+        "Dfa": 2.833
+      },
+      "extended": {
+        "Dfb": 84.561,
+        "Dfc": 4.56,
+        "Cfa": 4.464,
+        "Cfb": 3.31,
+        "Dfa": 2.833
+      }
+    },
+    {
+      "name": "Slovenia",
+      "codes": ["SI", "SVN"],
+      "continent": "Europe",
+      "base": {
+        "Cfb": 46.639,
+        "Dfb": 40.955,
+        "Cfa": 8.682,
+        "Dfc": 3.586
+      },
+      "extended": {
+        "Cfb": 46.639,
+        "Dfb": 40.955,
+        "Cfa": 8.682,
+        "Dfc": 3.586
+      }
+    },
+    {
+      "name": "Solomon Islands",
+      "codes": ["SB", "SLB"],
+      "continent": "Oceania",
+      "base": {
+        "Af": 99.723
+      },
+      "extended": {
+        "Af": 99.723
+      }
+    },
+    {
+      "name": "Somalia",
+      "codes": ["SO", "SOM"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 52.908,
+        "BSh": 46.41,
+        "Aw": 0.674
+      },
+      "extended": {
+        "BWhs": 52.908,
+        "BShs": 44.289,
+        "BShw": 2.121,
+        "As": 0.674
+      }
+    },
+    {
+      "name": "Somaliland",
+      "codes": [],
+      "continent": "Africa",
+      "base": {
+        "BWh": 88.637,
+        "BSh": 10.901,
+        "BSk": 0.367
+      },
+      "extended": {
+        "BWhs": 79.48,
+        "BShw": 8.651,
+        "BWhw": 7.892,
+        "BShs": 1.647,
+        "BWh": 1.264,
+        "BSh": 0.604,
+        "BSks": 0.367
+      }
+    },
+    {
+      "name": "South Africa",
+      "codes": ["ZA", "ZAF"],
+      "continent": "Africa",
+      "base": {
+        "BSk": 21.871,
+        "BSh": 20.667,
+        "BWh": 19.369,
+        "Cwb": 12.993,
+        "BWk": 8.698,
+        "Cfb": 7.527,
+        "Cfa": 3.599,
+        "Cwa": 2.811,
+        "Csb": 1.154,
+        "Csa": 0.891,
+        "Aw": 0.393
+      },
+      "extended": {
+        "BShw": 17.383,
+        "Cwbh": 12.838,
+        "BSk": 11.665,
+        "BSkw": 8.871,
+        "BWhw": 8.644,
+        "BWh": 7.45,
+        "BWk": 7.055,
+        "Cfbh": 3.914,
+        "Cfb": 3.416,
+        "BWhs": 3.275,
+        "Cfa": 2.601,
+        "BSh": 2.194,
+        "Cwa": 1.575,
+        "BWks": 1.53,
+        "BSks": 1.305,
+        "Cwah": 1.236,
+        "BShs": 1.09,
+        "Cfai": 0.973,
+        "Csa": 0.891,
+        "Csb": 0.76,
+        "Aw": 0.393,
+        "Csbh": 0.309,
+        "Cfbi": 0.197,
+        "Cwb": 0.156,
+        "BWkw": 0.112,
+        "Csbi": 0.085
+      }
+    },
+    {
+      "name": "South Korea",
+      "codes": ["KR", "KOR"],
+      "continent": "Asia",
+      "base": {
+        "Dwa": 56.11,
+        "Cfa": 16.813,
+        "Cwa": 11.102,
+        "Dfa": 9.433,
+        "Dwb": 3.289,
+        "Dfb": 3.216
+      },
+      "extended": {
+        "Dwa": 56.11,
+        "Cfa": 16.813,
+        "Cwa": 11.102,
+        "Dfa": 9.433,
+        "Dwb": 3.289,
+        "Dfb": 3.216
+      }
+    },
+    {
+      "name": "South Sudan",
+      "codes": ["SS", "SSD"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 83.381,
+        "BSh": 16.466,
+        "Cwb": 0.148
+      },
+      "extended": {
+        "Aw": 83.381,
+        "BShs": 11.712,
+        "BShw": 4.067,
+        "BSh": 0.688,
+        "Cwbh": 0.148
+      }
+    },
+    {
+      "name": "Spain",
+      "codes": ["ES", "ESP"],
+      "continent": "Europe",
+      "base": {
+        "Csa": 41.296,
+        "Csb": 18.351,
+        "BSk": 15.496,
+        "Cfb": 14.51,
+        "Cfa": 6.62,
+        "BSh": 1.525,
+        "Dfb": 0.676,
+        "BWh": 0.534,
+        "Dfc": 0.528,
+        "Dsb": 0.356
+      },
+      "extended": {
+        "Csa": 37.666,
+        "BSks": 12.356,
+        "Csb": 10.701,
+        "Csbh": 6.876,
+        "Cfa": 6.274,
+        "Cfbh": 5.82,
+        "Cfb": 5.464,
+        "Csah": 3.539,
+        "BSk": 3.086,
+        "Cfbs": 2.518,
+        "BShs": 1.365,
+        "Csbi": 0.704,
+        "Dfb": 0.614,
+        "Cfbsh": 0.584,
+        "BWhs": 0.534,
+        "Dfc": 0.461,
+        "Dsb": 0.356,
+        "Cfah": 0.347,
+        "BShsi": 0.16,
+        "Cfbsi": 0.121
+      }
+    },
+    {
+      "name": "Sri Lanka",
+      "codes": ["LK", "LKA"],
+      "continent": "Asia",
+      "base": {
+        "Aw": 51.874,
+        "Af": 27.185,
+        "Am": 19.4,
+        "Cfb": 1.54
+      },
+      "extended": {
+        "As": 51.869,
+        "Af": 27.185,
+        "Am": 19.4,
+        "Cfbh": 1.275
+      }
+    },
+    {
+      "name": "Sudan",
+      "codes": ["SD", "SDN"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 74.145,
+        "BSh": 23.635,
+        "Aw": 2.133,
+        "Cwa": 0.064
+      },
+      "extended": {
+        "BWhs": 53.802,
+        "BShs": 21.546,
+        "BWhw": 12.412,
+        "BWh": 7.931,
+        "Aw": 2.133,
+        "BShw": 2.086,
+        "Cwah": 0.064
+      }
+    },
+    {
+      "name": "Suriname",
+      "codes": ["SR", "SUR"],
+      "continent": "South America",
+      "base": {
+        "Am": 62.511,
+        "Af": 37.489
+      },
+      "extended": {
+        "Am": 62.511,
+        "Af": 37.489
+      }
+    },
+    {
+      "name": "Sweden",
+      "codes": ["SE", "SWE"],
+      "continent": "Europe",
+      "base": {
+        "Dfc": 59.176,
+        "Dfb": 35.738,
+        "Cfb": 3.388,
+        "ET": 1.699
+      },
+      "extended": {
+        "Dfc": 59.176,
+        "Dfb": 35.738,
+        "Cfb": 3.388,
+        "ET": 1.699
+      }
+    },
+    {
+      "name": "Switzerland",
+      "codes": ["CH", "CHE"],
+      "continent": "Europe",
+      "base": {
+        "Cfb": 37.439,
+        "Dfb": 24.65,
+        "Dfc": 19.859,
+        "ET": 17.33
+      },
+      "extended": {
+        "Cfb": 37.398,
+        "Dfb": 24.65,
+        "Dfc": 19.859,
+        "ET": 17.33
+      }
+    },
+    {
+      "name": "Syria",
+      "codes": ["SY", "SYR"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 43.566,
+        "BSh": 26.994,
+        "Csa": 16.375,
+        "BSk": 8.415,
+        "BWk": 4.018,
+        "Csb": 0.335,
+        "Dsb": 0.298
+      },
+      "extended": {
+        "BWhs": 43.566,
+        "BShs": 26.994,
+        "Csa": 15.148,
+        "BSks": 8.415,
+        "BWks": 4.018,
+        "Csah": 1.228,
+        "Csbh": 0.335,
+        "Dsb": 0.298
+      }
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "codes": ["ST", "STP"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 85.467
+      },
+      "extended": {
+        "As": 85.467
+      }
+    },
+    {
+      "name": "Taiwan",
+      "codes": ["TW", "TWN"],
+      "continent": "Asia",
+      "base": {
+        "Cfa": 31.684,
+        "Cwa": 29.691,
+        "Cfb": 22.469,
+        "Am": 7.411,
+        "Cwb": 5.034,
+        "Aw": 3.026
+      },
+      "extended": {
+        "Cwa": 26.192,
+        "Cfa": 22.414,
+        "Cfbhi": 16.344,
+        "Am": 7.411,
+        "Cfbh": 6.08,
+        "Cwbh": 4.42,
+        "Cfai": 3.852,
+        "Aw": 3.026,
+        "Cfahi": 2.529,
+        "Cwai": 1.87
+      }
+    },
+    {
+      "name": "Tajikistan",
+      "codes": ["TJ", "TJK"],
+      "continent": "Asia",
+      "base": {
+        "ET": 42.409,
+        "Dsb": 15.389,
+        "Dsc": 12.469,
+        "BSk": 8.858,
+        "Csa": 7.883,
+        "Dsa": 4.764,
+        "BSh": 3.387,
+        "EF": 2.33,
+        "BWk": 1.616,
+        "Dfc": 0.893
+      },
+      "extended": {
+        "ETs": 27.419,
+        "Dsb": 15.389,
+        "ET": 14.99,
+        "Dsc": 12.469,
+        "BSks": 8.855,
+        "Csa": 5.066,
+        "Dsa": 4.764,
+        "BShs": 3.387,
+        "Csah": 2.818,
+        "EFs": 1.755,
+        "BWks": 1.616,
+        "Dfc": 0.893,
+        "EF": 0.575
+      }
+    },
+    {
+      "name": "Tanzania",
+      "codes": ["TZ", "TZA"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 73.442,
+        "BSh": 12.457,
+        "Csb": 7.401,
+        "Csa": 3.837,
+        "Am": 1.369,
+        "Cfb": 0.682,
+        "Cwb": 0.59,
+        "Cfa": 0.106,
+        "Cwa": 0.053
+      },
+      "extended": {
+        "Aw": 72.931,
+        "BShs": 12.373,
+        "Csbh": 7.401,
+        "Csah": 3.628,
+        "Am": 1.369,
+        "Cwbh": 0.59,
+        "Cfbsh": 0.539,
+        "As": 0.511,
+        "Csa": 0.209,
+        "Cfbh": 0.142,
+        "Cfash": 0.093,
+        "BShw": 0.084,
+        "Cwah": 0.053
+      }
+    },
+    {
+      "name": "Thailand",
+      "codes": ["TH", "THA"],
+      "continent": "Asia",
+      "base": {
+        "Aw": 81.06,
+        "Am": 14.799,
+        "Af": 2.015,
+        "Cwa": 1.953,
+        "Cwb": 0.173
+      },
+      "extended": {
+        "Aw": 81.06,
+        "Am": 14.799,
+        "Af": 2.015,
+        "Cwah": 1.885,
+        "Cwbh": 0.173
+      }
+    },
+    {
+      "name": "Togo",
+      "codes": ["TG", "TGO"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 100.0
+      },
+      "extended": {
+        "Aw": 100.0
+      }
+    },
+    {
+      "name": "Tonga",
+      "codes": ["TO", "TON"],
+      "continent": "Oceania",
+      "base": {
+        "Af": 100.0
+      },
+      "extended": {
+        "Af": 100.0
+      }
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "codes": ["TT", "TTO"],
+      "continent": "North America",
+      "base": {
+        "Am": 52.21,
+        "Af": 47.142
+      },
+      "extended": {
+        "Am": 52.21,
+        "Af": 47.142
+      }
+    },
+    {
+      "name": "Tunisia",
+      "codes": ["TN", "TUN"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 66.848,
+        "BSh": 12.952,
+        "Csa": 12.571,
+        "BSk": 7.011,
+        "BWk": 0.607
+      },
+      "extended": {
+        "BWhs": 66.649,
+        "BShs": 12.33,
+        "Csa": 12.3,
+        "BSks": 4.203,
+        "BSk": 2.808,
+        "BSh": 0.622,
+        "BWks": 0.495
+      }
+    },
+    {
+      "name": "Turkey",
+      "codes": ["TR", "TUR"],
+      "continent": "Asia",
+      "base": {
+        "Csa": 39.24,
+        "Dsb": 22.542,
+        "Dsa": 11.156,
+        "Dfb": 10.391,
+        "BSk": 5.328,
+        "Cfa": 3.741,
+        "Cfb": 2.852,
+        "Csb": 2.63,
+        "Dfc": 0.981,
+        "BSh": 0.419,
+        "Dsc": 0.399,
+        "Dfa": 0.22,
+        "ET": 0.101
+      },
+      "extended": {
+        "Csa": 30.636,
+        "Dsb": 22.542,
+        "Dsa": 11.156,
+        "Dfb": 10.391,
+        "Csah": 8.605,
+        "BSks": 5.068,
+        "Cfa": 3.718,
+        "Cfb": 2.687,
+        "Csbh": 1.749,
+        "Dfc": 0.981,
+        "Csb": 0.881,
+        "BShs": 0.419,
+        "Dsc": 0.399,
+        "BSk": 0.259,
+        "Dfa": 0.22,
+        "Cfbh": 0.16,
+        "ET": 0.094
+      }
+    },
+    {
+      "name": "Turkmenistan",
+      "codes": ["TM", "TKM"],
+      "continent": "Asia",
+      "base": {
+        "BWk": 65.751,
+        "BSk": 12.51,
+        "BWh": 12.334,
+        "BSh": 7.975,
+        "Csa": 1.071,
+        "Dsa": 0.182,
+        "Dsb": 0.174
+      },
+      "extended": {
+        "BWks": 65.751,
+        "BSks": 12.51,
+        "BWhs": 12.334,
+        "BShs": 7.975,
+        "Csa": 0.977,
+        "Dsa": 0.182,
+        "Dsb": 0.174
+      }
+    },
+    {
+      "name": "Uganda",
+      "codes": ["UG", "UGA"],
+      "continent": "Africa",
+      "base": {
+        "Aw": 74.744,
+        "Af": 10.923,
+        "Am": 8.957,
+        "BSh": 2.607,
+        "Cfb": 2.418
+      },
+      "extended": {
+        "Aw": 71.719,
+        "Af": 10.923,
+        "Am": 8.957,
+        "As": 3.024,
+        "Cfbh": 2.34,
+        "BShw": 1.903,
+        "BSh": 0.704
+      }
+    },
+    {
+      "name": "Ukraine",
+      "codes": ["UA", "UKR"],
+      "continent": "Europe",
+      "base": {
+        "Dfb": 63.319,
+        "Dfa": 35.648,
+        "Dfc": 0.636,
+        "Cfa": 0.314
+      },
+      "extended": {
+        "Dfb": 63.319,
+        "Dfa": 35.648,
+        "Dfc": 0.636,
+        "Cfa": 0.314
+      }
+    },
+    {
+      "name": "United Arab Emirates",
+      "codes": ["AE", "ARE"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 99.971
+      },
+      "extended": {
+        "BWhs": 99.971
+      }
+    },
+    {
+      "name": "United Kingdom",
+      "codes": ["GB", "GBR"],
+      "continent": "Europe",
+      "base": {
+        "Cfb": 96.698,
+        "Cfc": 3.158
+      },
+      "extended": {
+        "Cfb": 75.827,
+        "Cfbi": 20.871,
+        "Cfci": 1.855,
+        "Cfc": 1.302
+      }
+    },
+    {
+      "name": "United States",
+      "codes": ["US", "USA"],
+      "continent": "North America",
+      "base": {
+        "Cfa": 22.787,
+        "BSk": 16.771,
+        "Dfb": 14.884,
+        "Dfa": 14.195,
+        "Dfc": 12.628,
+        "Dsb": 2.958,
+        "ET": 2.557,
+        "BWh": 2.263,
+        "Csb": 2.232,
+        "BWk": 1.952,
+        "Dsc": 1.827,
+        "BSh": 1.724,
+        "Csa": 1.525,
+        "Cfb": 0.603,
+        "Dsa": 0.286,
+        "Am": 0.173,
+        "Dwa": 0.172,
+        "Dwc": 0.151,
+        "Aw": 0.098,
+        "Dwb": 0.09,
+        "Af": 0.064,
+        "EF": 0.032,
+        "Cfc": 0.026
+      },
+      "extended": {
+        "Cfa": 22.764,
+        "Dfb": 14.755,
+        "Dfa": 14.195,
+        "Dfc": 12.227,
+        "BSk": 11.701,
+        "BSks": 4.306,
+        "Dsb": 2.958,
+        "BWhs": 2.0,
+        "Dsc": 1.827,
+        "Csb": 1.634,
+        "ET": 1.604,
+        "BWks": 1.206,
+        "BSh": 1.101,
+        "Csa": 1.026,
+        "ETs": 0.921,
+        "BSkw": 0.764,
+        "BWk": 0.747,
+        "BShs": 0.623,
+        "Csbh": 0.593,
+        "Csah": 0.498,
+        "Dfcs": 0.401,
+        "Dsa": 0.286,
+        "BWh": 0.263,
+        "Cfb": 0.233,
+        "Cfbh": 0.222,
+        "Am": 0.173,
+        "Dwa": 0.172,
+        "Dwc": 0.151,
+        "Cfbs": 0.139,
+        "Dfbs": 0.129,
+        "Dwb": 0.09,
+        "Aw": 0.08,
+        "Af": 0.064,
+        "ETw": 0.032,
+        "EFs": 0.031,
+        "Cfah": 0.023,
+        "As": 0.019,
+        "Cfcs": 0.011,
+        "Csbi": 0.006
+      }
+    },
+    {
+      "name": "Uruguay",
+      "codes": ["UY", "URY"],
+      "continent": "South America",
+      "base": {
+        "Cfa": 97.526,
+        "Cfb": 2.474
+      },
+      "extended": {
+        "Cfa": 97.526,
+        "Cfb": 2.474
+      }
+    },
+    {
+      "name": "Uzbekistan",
+      "codes": ["UZ", "UZB"],
+      "continent": "Asia",
+      "base": {
+        "BWk": 69.193,
+        "BSk": 14.95,
+        "Csa": 8.125,
+        "Dsb": 2.97,
+        "Dsa": 2.444,
+        "Dsc": 0.971,
+        "BSh": 0.799,
+        "BWh": 0.277,
+        "ET": 0.261
+      },
+      "extended": {
+        "BWks": 68.343,
+        "BSks": 14.95,
+        "Csa": 7.534,
+        "Dsb": 2.97,
+        "Dsa": 2.444,
+        "Dsc": 0.971,
+        "BWk": 0.851,
+        "BShs": 0.799,
+        "Csah": 0.591,
+        "BWhs": 0.277,
+        "ETs": 0.197
+      }
+    },
+    {
+      "name": "Vanuatu",
+      "codes": ["VU", "VUT"],
+      "continent": "Oceania",
+      "base": {
+        "Af": 99.867
+      },
+      "extended": {
+        "Af": 99.867
+      }
+    },
+    {
+      "name": "Vatican",
+      "codes": ["VA", "VAT"],
+      "continent": "Europe",
+      "base": {
+        "Csa": 100.0
+      },
+      "extended": {
+        "Csa": 100.0
+      }
+    },
+    {
+      "name": "Venezuela",
+      "codes": ["VE", "VEN"],
+      "continent": "South America",
+      "base": {
+        "Aw": 48.443,
+        "Af": 26.529,
+        "Am": 21.166,
+        "Cfb": 1.917,
+        "BSh": 1.52,
+        "ET": 0.236,
+        "Cwb": 0.174
+      },
+      "extended": {
+        "Aw": 48.421,
+        "Af": 26.529,
+        "Am": 21.166,
+        "Cfbh": 1.903,
+        "BShs": 1.197,
+        "BSh": 0.266,
+        "ET": 0.232,
+        "Cwbh": 0.174,
+        "BShw": 0.057
+      }
+    },
+    {
+      "name": "Vietnam",
+      "codes": ["VN", "VNM"],
+      "continent": "Asia",
+      "base": {
+        "Cwa": 40.06,
+        "Aw": 30.421,
+        "Am": 21.766,
+        "Cwb": 3.555,
+        "Cfa": 3.054,
+        "Af": 1.07
+      },
+      "extended": {
+        "Cwa": 34.615,
+        "Aw": 30.421,
+        "Am": 21.766,
+        "Cwah": 5.445,
+        "Cwbh": 3.555,
+        "Cfa": 2.343,
+        "Af": 1.07,
+        "Cfas": 0.315,
+        "Cfash": 0.287
+      }
+    },
+    {
+      "name": "Western Sahara",
+      "codes": ["EH", "ESH"],
+      "continent": "Africa",
+      "base": {
+        "BWh": 100.0
+      },
+      "extended": {
+        "BWhs": 100.0
+      }
+    },
+    {
+      "name": "Yemen",
+      "codes": ["YE", "YEM"],
+      "continent": "Asia",
+      "base": {
+        "BWh": 93.644,
+        "BSh": 3.956,
+        "BSk": 1.494,
+        "BWk": 0.726,
+        "Cwb": 0.179
+      },
+      "extended": {
+        "BWhs": 60.903,
+        "BWh": 18.545,
+        "BWhw": 14.196,
+        "BShw": 3.91,
+        "BSkw": 1.448,
+        "BWks": 0.484,
+        "BWkw": 0.242,
+        "Cwbh": 0.179
+      }
+    },
+    {
+      "name": "Zambia",
+      "codes": ["ZM", "ZMB"],
+      "continent": "Africa",
+      "base": {
+        "Cwa": 53.134,
+        "Aw": 32.729,
+        "Csa": 7.392,
+        "BSh": 6.279,
+        "Csb": 0.295,
+        "Cwb": 0.171
+      },
+      "extended": {
+        "Cwah": 51.084,
+        "Aw": 32.729,
+        "Csah": 7.069,
+        "BShw": 5.986,
+        "Cwa": 2.05,
+        "Csa": 0.323,
+        "Csbh": 0.295,
+        "BShs": 0.292,
+        "Cwbh": 0.171
+      }
+    },
+    {
+      "name": "Zimbabwe",
+      "codes": ["ZW", "ZWE"],
+      "continent": "Africa",
+      "base": {
+        "BSh": 60.476,
+        "Cwa": 24.633,
+        "Cwb": 9.742,
+        "Aw": 2.023,
+        "Csa": 1.598,
+        "BWh": 1.527
+      },
+      "extended": {
+        "BShw": 56.153,
+        "Cwah": 19.157,
+        "Cwbh": 9.735,
+        "Cwa": 5.476,
+        "BShs": 4.323,
+        "Aw": 2.023,
+        "BWhw": 1.527,
+        "Csa": 0.841,
+        "Csah": 0.757
+      }
+    }
+  ]
+}

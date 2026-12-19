@@ -55,3 +55,26 @@ export {
   WB_85F_C,
   type WetBulbLabel,
 } from './wetbulb';
+export {
+  classifyKoppen,
+  describeKoppen,
+  formatKoppen,
+  type ClimateNormals,
+  type KoppenClass,
+  type KoppenTag,
+} from './koppen';
+export {
+  BORDER_BELOW,
+  BORDER_RIGHT,
+  CLIMATE_DIVERSITY,
+  CONTINENTS,
+  type ClimateDiversity,
+  type ContinentMap,
+  type CountryClimates,
+  type CountryMap,
+  completeCountryList,
+  continentMap,
+  countryMaps,
+  rankByDiversity,
+  resolveCountries,
+} from './diversity';

@@ -24,6 +24,7 @@ The muggy-probability comparison: Tokyo's monsoon season hits 100% in early Augu
 | `/muggy <city>` | Muggy probability (dew point ≥ 18°C) |
 | `/wet <city>` | Wet-day probability (≥ 1 mm of rain) |
 | `/compare <city_a> <city_b> [chart]` | Both cities side-by-side. `chart` choices: `heatmap`, `muggy`, `wetday`, `all` |
+| `/climate-diversity <continent or countries>` | Rank a continent, or any 2-10 countries (comma-separated), by how many Köppen climate types they contain. A continent or a single country also gets a climate map, and a single country shows its full list |
 
 Every graphics command (climate + live weather) also takes an optional `theme` choice: `dark` (default) or `light`.
 
