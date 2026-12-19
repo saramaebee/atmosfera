@@ -129,3 +129,15 @@ describe('geocodeCity raw (live)', () => {
     expect(candidates[0]!.country).toBe('Argentina');
   }, 15_000);
 });
+
+describe('geocodeCity with territory rows (live)', () => {
+  it('derives the country name when Open-Meteo sends only the code', async () => {
+    const candidates = await geocodeCity('San Juan');
+    expect(candidates.some((c) => c.country === 'Puerto Rico')).toBe(true);
+  }, 15_000);
+
+  it('drops rows with neither country nor code instead of throwing', async () => {
+    const candidates = await geocodeCity('Antarctica');
+    expect(candidates.every((c) => c.country.length > 0)).toBe(true);
+  }, 15_000);
+});
