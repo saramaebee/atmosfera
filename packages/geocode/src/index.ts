@@ -23,7 +23,9 @@ const openMeteoResultSchema = z.object({
   name: z.string(),
   latitude: z.number(),
   longitude: z.number(),
-  country: z.string(),
+  // Omitted for territories (Hong Kong, Puerto Rico, Bermuda…), which carry only the code.
+  country: z.string().optional(),
+  country_code: z.string().optional(),
   admin1: z.string().optional(),
   timezone: z.string(),
   population: z.number().optional(),
@@ -32,6 +34,8 @@ const openMeteoResultSchema = z.object({
 const openMeteoResponseSchema = z.object({
   results: z.array(openMeteoResultSchema).optional(),
 });
+
+const regionNames = new Intl.DisplayNames(['en'], { type: 'region' });
 
 const GEOCODE_URL = 'https://geocoding-api.open-meteo.com/v1/search';
 
@@ -51,17 +55,22 @@ export async function geocodeCity(query: string): Promise<GeocodeCandidate[]> {
   const parsed = openMeteoResponseSchema.parse(json);
   const results = parsed.results ?? [];
 
-  return results.map((r) => ({
-    source: 'open-meteo' as const,
-    canonicalName: r.name,
-    region: r.admin1 ?? null,
-    country: r.country,
-    latitude: r.latitude,
-    longitude: r.longitude,
-    timezone: r.timezone,
-    population: r.population ?? null,
-    openMeteoId: r.id,
-  }));
+  return results.flatMap((r) => {
+    const country = r.country ?? (r.country_code && regionNames.of(r.country_code));
+    // Neither name nor code: a continent or ocean, not a city.
+    if (!country) return [];
+    return {
+      source: 'open-meteo' as const,
+      canonicalName: r.name,
+      region: r.admin1 ?? null,
+      country,
+      latitude: r.latitude,
+      longitude: r.longitude,
+      timezone: r.timezone,
+      population: r.population ?? null,
+      openMeteoId: r.id,
+    };
+  });
 }
 
 export async function geocodeTop(query: string): Promise<GeocodeCandidate> {
