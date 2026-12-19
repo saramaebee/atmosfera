@@ -50,6 +50,7 @@ describe('command permission/scope hygiene', () => {
       'ping',
       'now',
       'climate',
+      'climate-diversity',
       'wet',
       'muggy',
       'compare',

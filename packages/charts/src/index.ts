@@ -6,6 +6,7 @@ export {
   renderWetDayComparisonSvg,
 } from './muggy';
 export { renderTemperatureComparisonSvg, HEATMAP_WIDTH } from './temperature';
+export { renderCountryClimatesSvg, renderDiversityRankingSvg } from './diversity';
 export { svgToPng, svgToRgba } from './raster';
 export {
   buildRadarGif,
